@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" role="img" aria-label="推測デコードの模式図。通常は本体が1回の計算で1トークンを出す。DFlash-2では小さなモデルが7トークンをまとめて予想し、本体が1回の計算で確かめ、外れた所から後ろを捨てる" font-family="-apple-system, 'Hiragino Sans', 'Noto Sans JP', sans-serif">
+<rect width="960" height="440" fill="#ffffff"/>
+<text x="24" y="34" font-size="17" fill="#191919" text-anchor="start" font-weight="600">OFF：本体が1つずつ出す</text>
+<rect x="150" y="58" width="62" height="36" rx="6" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<text x="181.0" y="81" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="400">雨</text>
+<path d="M220 76 h64 m-7 -5 l7 5 l-7 5" fill="none" stroke="#666666" stroke-width="1.5"/>
+<rect x="300" y="58" width="62" height="36" rx="6" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<text x="331.0" y="81" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="400">の日</text>
+<path d="M370 76 h64 m-7 -5 l7 5 l-7 5" fill="none" stroke="#666666" stroke-width="1.5"/>
+<rect x="450" y="58" width="62" height="36" rx="6" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<text x="481.0" y="81" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="400">は</text>
+<text x="24" y="81" font-size="14" fill="#666666" text-anchor="start" font-weight="400">本体の計算</text>
+<text x="620" y="81" font-size="15" fill="#191919" text-anchor="start" font-weight="600">本体の計算3回で3トークン</text>
+<line x1="24" x2="936" y1="124" y2="124" stroke="#e7e7e7"/>
+<text x="24" y="160" font-size="17" fill="#191919" text-anchor="start" font-weight="600">ON：小さなモデルがまとめて予想し、本体が1回でまとめて照合する</text>
+<text x="24" y="207" font-size="14" fill="#666666" text-anchor="start" font-weight="400">① まとめて予想</text>
+<rect x="180" y="184" width="62" height="36" rx="6" fill="#ffffff" stroke="#257de0" stroke-width="1.5"/>
+<text x="211.0" y="207" font-size="14" fill="#191919" text-anchor="middle" font-weight="400">雨</text>
+<rect x="252" y="184" width="62" height="36" rx="6" fill="#ffffff" stroke="#257de0" stroke-width="1.5"/>
+<text x="283.0" y="207" font-size="14" fill="#191919" text-anchor="middle" font-weight="400">の日</text>
+<rect x="324" y="184" width="62" height="36" rx="6" fill="#ffffff" stroke="#257de0" stroke-width="1.5"/>
+<text x="355.0" y="207" font-size="14" fill="#191919" text-anchor="middle" font-weight="400">は</text>
+<rect x="396" y="184" width="62" height="36" rx="6" fill="#ffffff" stroke="#257de0" stroke-width="1.5"/>
+<text x="427.0" y="207" font-size="14" fill="#191919" text-anchor="middle" font-weight="400">本</text>
+<rect x="468" y="184" width="62" height="36" rx="6" fill="#ffffff" stroke="#257de0" stroke-width="1.5"/>
+<text x="499.0" y="207" font-size="14" fill="#191919" text-anchor="middle" font-weight="400">が</text>
+<rect x="540" y="184" width="62" height="36" rx="6" fill="#ffffff" stroke="#257de0" stroke-width="1.5"/>
+<text x="571.0" y="207" font-size="14" fill="#191919" text-anchor="middle" font-weight="400">赤</text>
+<rect x="612" y="184" width="62" height="36" rx="6" fill="#ffffff" stroke="#257de0" stroke-width="1.5"/>
+<text x="643.0" y="207" font-size="14" fill="#191919" text-anchor="middle" font-weight="400">く</text>
+<text x="700" y="207" font-size="14" fill="#666666" text-anchor="start" font-weight="400">最大7トークン</text>
+<text x="24" y="267" font-size="14" fill="#666666" text-anchor="start" font-weight="400">② 本体が照合</text>
+<rect x="180" y="244" width="62" height="36" rx="6" fill="#257de0" stroke="#257de0" stroke-width="1.5"/>
+<text x="211.0" y="267" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="400">雨</text>
+<rect x="252" y="244" width="62" height="36" rx="6" fill="#257de0" stroke="#257de0" stroke-width="1.5"/>
+<text x="283.0" y="267" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="400">の日</text>
+<rect x="324" y="244" width="62" height="36" rx="6" fill="#257de0" stroke="#257de0" stroke-width="1.5"/>
+<text x="355.0" y="267" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="400">は</text>
+<rect x="396" y="244" width="62" height="36" rx="6" fill="#257de0" stroke="#257de0" stroke-width="1.5"/>
+<text x="427.0" y="267" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="400">本</text>
+<rect x="468" y="244" width="62" height="36" rx="6" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="499.0" y="267" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">が</text>
+<rect x="540" y="244" width="62" height="36" rx="6" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="571.0" y="267" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">赤</text>
+<rect x="612" y="244" width="62" height="36" rx="6" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="643.0" y="267" font-size="14" fill="#666666" text-anchor="middle" font-weight="400">く</text>
+<text x="700" y="260" font-size="14" fill="#666666" text-anchor="start" font-weight="400">最初に外れた所から</text>
+<text x="700" y="280" font-size="14" fill="#666666" text-anchor="start" font-weight="400">後ろは捨てる</text>
+<text x="24" y="327" font-size="14" fill="#666666" text-anchor="start" font-weight="400">③ 確定</text>
+<rect x="180" y="304" width="62" height="36" rx="6" fill="#257de0" stroke="#257de0" stroke-width="1.5"/>
+<text x="211.0" y="327" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="400">雨</text>
+<rect x="252" y="304" width="62" height="36" rx="6" fill="#257de0" stroke="#257de0" stroke-width="1.5"/>
+<text x="283.0" y="327" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="400">の日</text>
+<rect x="324" y="304" width="62" height="36" rx="6" fill="#257de0" stroke="#257de0" stroke-width="1.5"/>
+<text x="355.0" y="327" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="400">は</text>
+<rect x="396" y="304" width="62" height="36" rx="6" fill="#257de0" stroke="#257de0" stroke-width="1.5"/>
+<text x="427.0" y="327" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="400">本</text>
+<rect x="468" y="304" width="62" height="36" rx="6" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<text x="499.0" y="327" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="400">を</text>
+<text x="700" y="320" font-size="15" fill="#191919" text-anchor="start" font-weight="600">この例では1回の照合で</text>
+<text x="700" y="341" font-size="15" fill="#191919" text-anchor="start" font-weight="600">5トークン</text>
+<rect x="24" y="378" width="16" height="16" rx="3" fill="#257de0" stroke="#257de0" stroke-width="1.5"/>
+<text x="48" y="391" font-size="13" fill="#191919" text-anchor="start" font-weight="400">当たった予想</text>
+<rect x="170" y="378" width="16" height="16" rx="3" fill="#191919" stroke="#191919" stroke-width="1.5"/>
+<text x="194" y="391" font-size="13" fill="#191919" text-anchor="start" font-weight="400">本体が出した分</text>
+<rect x="330" y="378" width="16" height="16" rx="3" fill="#ffffff" stroke="#c2c2c2" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="354" y="391" font-size="13" fill="#191919" text-anchor="start" font-weight="400">捨てた予想</text>
+<text x="24" y="422" font-size="13" fill="#666666" text-anchor="start" font-weight="400">仕組みを示す模式図で、測定値ではありません。予想が外れるほど、予想にかけた時間が無駄になります。</text>
+</svg>

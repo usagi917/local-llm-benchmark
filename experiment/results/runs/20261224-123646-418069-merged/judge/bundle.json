@@ -1,0 +1,1243 @@
+[
+  {
+    "item_id": "biz-003",
+    "messages": [
+      {
+        "role": "system",
+        "content": "以下は架空の課題です。与えられた情報と指定された形式に従い、回答だけを返してください。"
+      },
+      {
+        "role": "user",
+        "content": "移転準備会議、書記は森。座長は冒頭、北館を八月二日から一般公開し、田辺を案内担当にするという前回案を読み上げた。これに対し施設課は北館が工事中で使えないと報告した。西館は椅子が十分にあるとの発言もあったが、会場費の再確認が必要で採決から外した。旧館なら追加費用は不要である。審議の結果、会場は旧館、設営の担当は田辺に決定した。設営を八月二日に行い、公開はその翌日とする。案内の担当については募集を続ける。予約を必須にする案は決めず次回へ送った。閉会間際に電話が入り、旧館の鍵を受け取れるのは八月三日の朝と判明。座長が採決をやり直し、設営と公開をそれぞれ一日ずつ後ろへずらすことを全員が了承した。会場と設営担当には変更がない。次回の会議は七月末を予定している。\n最終決定の会場、設営日・担当と公開日だけを句点で終える一文45字以内に要約。「旧館」「設営」「公開」を使用し日付はM月D日表記。"
+      }
+    ],
+    "axes": {
+      "表現力": "長さ自体は加点しない。0点 無関係／1点 日程を逆転／2点 設営と公開の区別が曖昧／3点 両日の役割は明瞭だが重複がある／4点 担当と二つの日程を正しく一読で追える"
+    },
+    "answers": [
+      {
+        "id": "8ff54e42aac35ef55cbce7a4",
+        "answer": "最終決定は会場旧館、設営8月3日担当田辺、公開8月4日。"
+      },
+      {
+        "id": "bafa3f777c4b8d94e8990b71",
+        "answer": ""
+      },
+      {
+        "id": "1a1d3937a1c03bed62b8a883",
+        "answer": "会場は旧館、設営は8月3日に田辺、公開は8月4日。"
+      }
+    ]
+  },
+  {
+    "item_id": "biz-005",
+    "messages": [
+      {
+        "role": "system",
+        "content": "以下は架空の課題です。与えられた情報と指定された形式に従い、回答だけを返してください。"
+      },
+      {
+        "role": "user",
+        "content": "全社員に9月1日13時から15時まで停電すると通知し事前保存を依頼。9月1日、13時、15時、停電、保存を含め60字以内。"
+      }
+    ],
+    "axes": {
+      "表現力": "長さ自体は加点しない。0点 無関係／1点 誤った案内／2点 保存のタイミングが不明／3点 正しいが読みにくい／4点 時間帯と事前保存のお願いが明快"
+    },
+    "answers": [
+      {
+        "id": "b3d2fbd8f91db8828411927b",
+        "answer": "全社員へ：9月1日13時から15時まで停電します。事前に保存してください。"
+      },
+      {
+        "id": "62e9ce3daa1b00045861ad5a",
+        "answer": "全社員へ：9月1日13時から15時まで停電します。事前に保存をお願いします。"
+      },
+      {
+        "id": "b92a3a3ed594d39ae4a4e774",
+        "answer": "9月1日13時～15時は停電となります。作業中のデータは必ず保存してください。"
+      }
+    ]
+  },
+  {
+    "item_id": "biz-012",
+    "messages": [
+      {
+        "role": "system",
+        "content": "以下は架空の課題です。与えられた情報と指定された形式に従い、回答だけを返してください。"
+      },
+      {
+        "role": "user",
+        "content": "法人事務部、早番から夕勤への連絡。朝の時点では南棟の台帳を伊東が回収し、北棟の封筒は原が補充、別館の名簿を森が照合する予定だった。昼の巡回で南棟の台帳のうち旧年度分だけを回収した。現年度分は貸出中で、夕方五時に返却される見込み。北棟の封筒は倉庫から届き、すでに補充を終えた。別館からは、照合は翌朝に回してほしいとの依頼があり、了承した。午後三時に本部から、東棟に置いた掲示物を午後六時までに差し替える依頼が加わった。こちらは原が引き受けた。夕方の訂正。南棟の回収担当を伊東から森に変更し、午後五時半を期限とする。掲示物の期限は十五分早める。なお、別館へ渡す封筒は来週の配送でよい。今夜の当番表は掲示板に掲載済み。\n今夜の残件だけ期限順に2行、全体65字以内。各行はHH:MMで始め、姓、棟名、対象物、動作を含める。台帳の年度も「現年度」か「旧年度」で明記。動作には回収・差し替えを使う。"
+      }
+    ],
+    "axes": {
+      "表現力": "長さ自体は加点しない。0点 無関係／1点 作業の担当が逆／2点 期限と作業が結びつかない／3点 担当と期限は明確だが冗長／4点 各行だけで担当と対象と行動が正しく分かる"
+    },
+    "answers": [
+      {
+        "id": "25772e5d742fc9d969cf78e0",
+        "answer": "17:30 森 南棟 現年度台帳 回収\n17:45 原 東棟 掲示物 差し替え"
+      },
+      {
+        "id": "2bcf8e39a85686633fbe8427",
+        "answer": ""
+      },
+      {
+        "id": "d6f9b9053f557337b8e3f06f",
+        "answer": "17:30 森 南棟 現年度 台帳 回収\n17:45 原 東棟 掲示物 差し替え"
+      }
+    ]
+  },
+  {
+    "item_id": "biz-016",
+    "messages": [
+      {
+        "role": "system",
+        "content": "以下は架空の課題です。与えられた情報と指定された形式に従い、回答だけを返してください。"
+      },
+      {
+        "role": "user",
+        "content": "職員に10月3日の受付研修を通知。10月3日、16時、講堂、受付研修を含め、筆記用具の持参を依頼。「筆記用具」を使う。"
+      }
+    ],
+    "axes": {
+      "表現力": "長さ自体は加点しない。0点 無関係／1点 誤った指示／2点 持参の依頼が曖昧／3点 必要事項はあるが硬すぎる／4点 職員が日時・場所・持ち物をひと目で把握できる"
+    },
+    "answers": [
+      {
+        "id": "6d4eb85b644fd2d23b20f25e",
+        "answer": "職員各位\n\n10月3日16時より、講堂にて受付研修を実施いたします。\n当日は筆記用具の持参をお願いいたします。\n\nご出席くださいますようお願い申し上げます。"
+      },
+      {
+        "id": "ba405a0e5e76b83b02598cdf",
+        "answer": "【通知】\n職員各位\n\n10月3日16時、講堂にて受付研修を実施いたします。\nなお、筆記用具の持参をお願いいたします。"
+      },
+      {
+        "id": "34c183622aa771f03843be89",
+        "answer": "職員各位\n\n10月3日の受付研修について通知します。\n\n日時：10月3日 16時\n場所：講堂\n内容：受付研修\n\n各自、筆記用具を持参してください。"
+      },
+      {
+        "id": "0c7afac127f74b0931766642",
+        "answer": "【通知】受付研修の実施について\n\n職員各位\n\n下記のとおり、受付研修を実施いたします。所属長より出席者を確実 please 確保し、対象者は必ず出席してください。\n\n日 時：10月3日 16:00\n場 所：講堂\n内 容：受付研修\n\nなお、当日は筆記用具をご持参ください。\n\n以上"
+      }
+    ]
+  },
+  {
+    "item_id": "code-001",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Python 3.12の関数を標準ライブラリだけで実装。解答コードだけを返し、外部アクセスや入出力、テスト記述は不要。"
+      },
+      {
+        "role": "user",
+        "content": "merge(spans) は未整列の整数の半開区間 [始点,終点] のリストを受け取る。始点>=終点の区間は捨て、重なる区間と端が接する区間を連鎖的に統合。開始順に同じ形式で返す。"
+      }
+    ],
+    "axes": {
+      "可読性": "長さ自体は加点しない。0点 判読不能／1点 処理の意図が不明／2点 端点の統合を追いにくい／3点 端点の統合が分かるが冗長／4点 端点の統合と例外処理を簡潔に表す",
+      "指示遵守": "長さ自体は加点しない。0点 無関係／1点 要求された処理を欠く／2点 端点の統合を一部無視／3点 指定に沿うが不要な副作用あり／4点 端点の統合を守り余計な処理なし"
+    },
+    "answers": [
+      {
+        "id": "00c5c85f7ceeb5136ffad476",
+        "answer": "def merge(spans):\n    spans = list(spans)\n    pairs = [(start, end) for start, end in spans if start < end]\n    if not pairs:\n        return []\n\n    as_list = False\n    for item in spans:\n        start, end = item\n        if start < end:\n            as_list = isinstance(item, list)\n            break\n\n    def make(start, end):\n        return [start, end] if as_list else (start, end)\n\n    pairs.sort(key=lambda pair: (pair[0], pair[1]))\n\n    result = []\n    cur_start, cur_end = pairs[0]\n    for start, end in pairs[1:]:\n        if start <= cur_end:\n            if end > cur_end:\n                cur_end = end\n        else:\n            result.append(make(cur_start, cur_end))\n            cur_start, cur_end = start, end\n    result.append(make(cur_start, cur_end))\n    return result"
+      },
+      {
+        "id": "af7324b9aa2e72c2cbabfde4",
+        "answer": "```python\ndef merge(spans):\n    \"\"\"半開区間 [start, end) の未整列リストを統合し、開始順のリストで返す。\n\n    start >= end の区間は破棄する。重なり合う区間および端が接する区間\n    (前の区間の終点 == 次の区間の始点) は連鎖的に統合される。\n    \"\"\"\n    valid = sorted((start, end) for start, end in spans if start < end)\n\n    merged = []\n    for start, end in valid:\n        if merged and start <= merged[-1][1]:\n            if end > merged[-1][1]:\n                merged[-1] = (merged[-1][0], end)\n        else:\n            merged.append((start, end))\n    return merged\n```"
+      },
+      {
+        "id": "4f7c71332d962154f6f9742b",
+        "answer": "```python\ndef merge(spans):\n    valid = []\n    for span in spans:\n        start, end = span\n        if start < end:\n            valid.append((start, end, type(span)))\n\n    valid.sort(key=lambda item: (item[0], item[1]))\n\n    result = []\n    cur_start = None\n    cur_end = None\n    cur_type = None\n\n    for start, end, typ in valid:\n        if cur_start is None:\n            cur_start, cur_end, cur_type = start, end, typ\n        elif start <= cur_end:\n            if end > cur_end:\n                cur_end = end\n        else:\n            if cur_type in (list, tuple):\n                result.append(cur_type(cur_start, cur_end))\n            else:\n                result.append((cur_start, cur_end))\n            cur_start, cur_end, cur_type = start, end, typ\n\n    if cur_start is not None:\n        if cur_type in (list, tuple):\n            result.append(cur_type(cur_start, cur_end))\n        else:\n            result.append((cur_start, cur_end))\n\n    return result\n```"
+      },
+      {
+        "id": "3f40086689799d6adafad20a",
+        "answer": "def merge(spans):\n    filtered = []\n    fmt = None\n    for span in spans:\n        start, end = span\n        if start >= end:\n            continue\n        if fmt is None:\n            fmt = type(span)\n        filtered.append((start, end))\n    if not filtered:\n        return []\n    filtered.sort(key=lambda x: (x[0], x[1]))\n    merged = []\n    cur_start, cur_end = filtered[0]\n    for start, end in filtered[1:]:\n        if start <= cur_end:\n            if end > cur_end:\n                cur_end = end\n        else:\n            merged.append((cur_start, cur_end))\n            cur_start, cur_end = start, end\n    merged.append((cur_start, cur_end))\n    if fmt is list:\n        return [list(interval) for interval in merged]\n    return merged"
+      },
+      {
+        "id": "5ddb8ab71c66ba35c7ac8975",
+        "answer": "```python\ndef merge(spans):\n    \"\"\"整数の半開区間 [start, end) の未整列リストを統合して返す。\n\n    start >= end の区間は破棄し、重なる区間および端が接する区間\n    (例: [1,3) と [3,5)) も連鎖的に統合する。返り値は開始点の昇順。\n    \"\"\"\n    valid = [(int(s), int(e)) for s, e in spans if s < e]\n    valid.sort()\n\n    merged = []\n    for start, end in valid:\n        if merged and start <= merged[-1][1]:\n            if end > merged[-1][1]:\n                merged[-1][1] = end\n        else:\n            merged.append([start, end])\n    return merged\n```"
+      },
+      {
+        "id": "110e44e0e9e9c769489df570",
+        "answer": "def merge(spans):\n    cleaned = []\n    for span in spans:\n        start, end = span\n        if start < end:\n            cleaned.append((start, end))\n    cleaned.sort(key=lambda item: (item[0], item[1]))\n    merged = []\n    for start, end in cleaned:\n        if merged and start <= merged[-1][1]:\n            if end > merged[-1][1]:\n                merged[-1] = (merged[-1][0], end)\n        else:\n            merged.append((start, end))\n    return merged"
+      },
+      {
+        "id": "52e5f1f96b0558a49618e79e",
+        "answer": "```python\ndef merge(spans):\n    # 始点 >= 終点の区間を除外し、開始順にソート\n    sorted_spans = sorted([s for s in spans if s[0] < s[1]], key=lambda x: x[0])\n    \n    if not sorted_spans:\n        return []\n    \n    merged = []\n    for start, end in sorted_spans:\n        # 前の区間と重なる、または端が接している場合（start <= 前の終点）\n        if merged and start <= merged[-1][1]:\n            merged[-1][1] = max(merged[-1][1], end)\n        else:\n            merged.append([start, end])\n            \n    return merged\n```"
+      },
+      {
+        "id": "8d2412fd780e5b9348490806",
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "item_id": "code-002",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Python 3.12の関数を標準ライブラリだけで実装。解答コードだけを返し、外部アクセスや入出力、テスト記述は不要。"
+      },
+      {
+        "role": "user",
+        "content": "履歴の全行が同じになるバグと、監視対象外の追加を修正。history(keys, changes) は文字列キー一覧に対し0から開始し、[キー,整数増分]ごとに累積値の辞書を独立に保存。未知キーは無視するがその行も残す。負の値は0に丸めてから次へ。初期行は含めない。\ndef history(keys, changes):\n    current=dict.fromkeys(keys,0); out=[]\n    for k,x in changes:\n        current[k]=current.get(k,0)+x; out.append(current)\n    return out"
+      }
+    ],
+    "axes": {
+      "可読性": "長さ自体は加点しない。0点 判読不能／1点 処理の意図が不明／2点 独立した履歴を追いにくい／3点 独立した履歴が分かるが冗長／4点 独立した履歴と例外処理を簡潔に表す",
+      "指示遵守": "長さ自体は加点しない。0点 無関係／1点 要求された処理を欠く／2点 独立した履歴を一部無視／3点 指定に沿うが不要な副作用あり／4点 独立した履歴を守り余計な処理なし"
+    },
+    "answers": [
+      {
+        "id": "51b116f068564d068f7a06c9",
+        "answer": ""
+      },
+      {
+        "id": "669e2e5579fb717cf4cacf6f",
+        "answer": "```python\ndef history(keys, changes):\n    current = dict.fromkeys(keys, 0)\n    out = []\n    for k, x in changes:\n        if k in current:\n            current[k] += x\n            if current[k] < 0:\n                current[k] = 0\n        out.append(dict(current))\n    return out\n```"
+      },
+      {
+        "id": "f2c51dc1eca85f4a69a4e078",
+        "answer": "def history(keys, changes):\n    current = dict.fromkeys(keys, 0)\n    out = []\n    for k, x in changes:\n        if k in current:\n            current[k] = max(0, current[k] + x)\n        out.append(dict(current))\n    return out"
+      },
+      {
+        "id": "cc61a69abbd872c1d8949192",
+        "answer": "```python\ndef history(keys, changes):\n    current = {k: 0 for k in keys}\n    out = []\n    for k, x in changes:\n        if k in current:\n            current[k] = max(0, current[k] + x)\n        out.append(current.copy())\n    return out\n```"
+      },
+      {
+        "id": "521b2461444b0b53a6d9fdf7",
+        "answer": "def history(keys, changes):\n    current = dict.fromkeys(keys, 0)\n    out = []\n    for k, x in changes:\n        if k in current:\n            value = current[k] + x\n            if value < 0:\n                value = 0\n            current[k] = value\n        out.append(dict(current))\n    return out"
+      },
+      {
+        "id": "cfd489a0f3ab7e655677bfa5",
+        "answer": "```python\ndef history(keys, changes):\n    \"\"\"文字列キー群の累積値を、変更のたびに行単位で記録する。\n\n    - 各行は独立した辞書（その時点のスナップショット）として保存する。\n    - 監視対象にないキーは無視するが、その行自体は記録に含む。\n    - 負になった値は 0 に丸めてから次の変更へ進む。\n    - 初期行（すべて 0）は記録しない。\n    \"\"\"\n    current = dict.fromkeys(keys, 0)\n    rows = []\n    for key, delta in changes:\n        if key in current:\n            value = current[key] + delta\n            current[key] = value if value > 0 else 0\n        rows.append(dict(current))\n    return rows\n```"
+      }
+    ]
+  },
+  {
+    "item_id": "code-003",
+    "messages": [
+      {
+        "role": "system",
+        "content": "TypeScriptの名前付きexport関数をstrictで型検査できる形で実装。型消去だけで実行可能にする。解答コードだけを返し、外部アクセスや入出力、テスト記述は不要。"
+      },
+      {
+        "role": "user",
+        "content": "lru(cap:number, ops:(['get',string]|['put',string,number])[]): (number|null)[] を実装。容量は非負整数。getの結果のみ順に返す。ミスはnull。成功したgetもputも最新扱いで、既存キーは上書き。溢れたら最も古いものを追い出す。キーに任意の文字列、値に0を含み得る。"
+      }
+    ],
+    "axes": {
+      "可読性": "長さ自体は加点しない。0点 判読不能／1点 処理の意図が不明／2点 LRUの更新順を追いにくい／3点 LRUの更新順が分かるが冗長／4点 LRUの更新順と例外処理を簡潔に表す",
+      "指示遵守": "長さ自体は加点しない。0点 無関係／1点 要求された処理を欠く／2点 LRUの更新順を一部無視／3点 指定に沿うが不要な副作用あり／4点 LRUの更新順を守り余計な処理なし"
+    },
+    "answers": [
+      {
+        "id": "b317ecfd3143b33c1c459663",
+        "answer": ""
+      },
+      {
+        "id": "bcf1d27013ce80cbc03ef047",
+        "answer": "```ts\nexport function lru(cap: number, ops: (['get', string] | ['put', string, number])[]): (number | null)[] {\n  const cache = new Map<string, number>();\n  const result: (number | null)[] = [];\n\n  for (const op of ops) {\n    if (op[0] === 'get') {\n      const key = op[1];\n      const value = cache.get(key);\n      if (value === undefined) {\n        result.push(null);\n      } else {\n        cache.delete(key);\n        cache.set(key, value);\n        result.push(value);\n      }\n    } else {\n      const key = op[1];\n      const value = op[2];\n      if (cache.has(key)) {\n        cache.delete(key);\n      }\n      cache.set(key, value);\n      if (cache.size > cap) {\n        const oldest = cache.keys().next().value;\n        if (oldest !== undefined) {\n          cache.delete(oldest);\n        }\n      }\n    }\n  }\n\n  return result;\n}\n```"
+      },
+      {
+        "id": "90f0ec0580f2e9da94426b73",
+        "answer": "```ts\ntype LruOp = ['get', string] | ['put', string, number];\n\nfunction isGet(op: LruOp): op is ['get', string] {\n  return op[0] === 'get';\n}\n\nexport function lru(\n  cap: number,\n  ops: (['get', string] | ['put', string, number])[]\n): (number | null)"
+      },
+      {
+        "id": "dc29279f16efedddf70ae627",
+        "answer": "export function lru(cap: number, ops: (['get', string] | ['put', string, number])[]): (number | null)[] {\n  const cache = new Map<string, number>();\n  const results: (number | null)[] = [];\n\n  for (const op of ops) {\n    if (op[0] === 'get') {\n      const value = cache.get(op[1]);\n      if (value === undefined) {\n        results.push(null);\n      } else {\n        cache.delete(op[1]);\n        cache.set(op[1], value);\n        results.push(value);\n      }\n    } else {\n      cache.delete(op[1]);\n      cache.set(op[1], op[2]);\n      if (cache.size > cap) {\n        const oldest = cache.keys().next().value;\n        if (oldest !== undefined) {\n          cache.delete(oldest);\n        }\n      }\n    }\n  }\n\n  return results;\n}"
+      }
+    ]
+  },
+  {
+    "item_id": "code-004",
+    "messages": [
+      {
+        "role": "system",
+        "content": "TypeScriptの名前付きexport関数をstrictで型検査できる形で実装。型消去だけで実行可能にする。解答コードだけを返し、外部アクセスや入出力、テスト記述は不要。"
+      },
+      {
+        "role": "user",
+        "content": "次の型エラーを修正。型定義と汎用シグネチャを保ち any、型アサーション、非null表明を使わない。okは値（nullやfalseも含む）、skipは無視、errは既定値を出力。順序を維持。\ntype Event<T> = {kind:\"ok\",value:T}|{kind:\"skip\"}|{kind:\"err\",reason:string};\nexport function collect<T>(rows:readonly Event<T>[], fallback:T): T[]{return rows.map(r=>r.value || fallback)}"
+      }
+    ],
+    "axes": {
+      "可読性": "長さ自体は加点しない。0点 判読不能／1点 処理の意図が不明／2点 判別共用体の絞り込みを追いにくい／3点 判別共用体の絞り込みが分かるが冗長／4点 判別共用体の絞り込みと例外処理を簡潔に表す",
+      "指示遵守": "長さ自体は加点しない。0点 無関係／1点 要求された処理を欠く／2点 判別共用体の絞り込みを一部無視／3点 指定に沿うが不要な副作用あり／4点 判別共用体の絞り込みを守り余計な処理なし"
+    },
+    "answers": [
+      {
+        "id": "46666a2d08f83dd991316e7a",
+        "answer": "```ts\ntype Event<T> = { kind: \"ok\"; value: T } | { kind: \"skip\" } | { kind: \"err\"; reason: string };\n\nexport function collect<T>(rows: readonly Event<T>[], fallback: T): T[] {\n  const result: T[] = [];\n  for (const row of rows) {\n    if (row.kind === \"ok\") {\n      result.push(row.value);\n    } else if (row.kind === \"err\") {\n      result.push(fallback);\n    }\n  }\n  return result;\n}\n```"
+      },
+      {
+        "id": "d3fde2231dbd07910448cb0f",
+        "answer": "type Event<T> = {kind:\"ok\",value:T}|{kind:\"skip\"}|{kind:\"err\",reason:string};\nexport function collect<T>(rows:readonly Event<T>[], fallback:T): T[]{\n  const result: T[] = [];\n  for (const row of rows) {\n    if (row.kind === \"ok\") {\n      result.push(row.value);\n    } else if (row.kind === \"err\") {\n      result.push(fallback);\n    }\n  }\n  return result;\n}"
+      },
+      {
+        "id": "a7b823f958956f79f68d78f7",
+        "answer": "```typescript\ntype Event<T> = {kind:\"ok\",value:T}|{kind:\"skip\"}|{kind:\"err\",reason:string};\n\nexport function collect<T>(rows: readonly Event<T>[], fallback: T): T[] {\n  const result: T[] = [];\n  for (const row of rows) {\n    switch (row.kind) {\n      case \"ok\":\n        result.push(row.value);\n        break;\n      case \"err\":\n        result.push(fallback);\n        break;\n      case \"skip\":\n        break;\n    }\n  }\n  return result;\n}\n```"
+      },
+      {
+        "id": "92f88cb94f4a92144e6518e3",
+        "answer": "```typescript\ntype Event<T> = {kind:\"ok\",value:T}|{kind:\"skip\"}|{kind:\"err\",reason:string};\n\nexport function collect<T>(rows:readonly Event<T>[], fallback:T): T[]{\n  const out:T[] = [];\n  for(const r of rows){\n    if(r.kind === \"ok\"){\n      out.push(r.value);\n    } else if(r.kind === \"err\"){\n      out.push(fallback);\n    }\n  }\n  return out;\n}\n```"
+      }
+    ]
+  },
+  {
+    "item_id": "code-005",
+    "messages": [
+      {
+        "role": "system",
+        "content": "SQLiteのSELECT文を1本だけ作成。解答コードだけを返し、外部アクセスや入出力、テスト記述は不要。"
+      },
+      {
+        "role": "user",
+        "content": "sales(team TEXT, amount INTEGER)。teamは非NULL。NULL金額を除外した上でチームごとに同額の重複を除き、高い順の上位2種類を抽出。各行にチーム名、金額、順位（1始まり）、その金額までの降順累積額（重複除外後）、そのチーム全種類の総額（3位以下も含む）をこの順で返す。チーム名昇順、次に順位昇順。ウィンドウ関数を使う。"
+      }
+    ],
+    "axes": {
+      "可読性": "長さ自体は加点しない。0点 判読不能／1点 処理の意図が不明／2点 重複排除と集計範囲を追いにくい／3点 重複排除と集計範囲が分かるが冗長／4点 重複排除と集計範囲と例外処理を簡潔に表す",
+      "指示遵守": "長さ自体は加点しない。0点 無関係／1点 要求された処理を欠く／2点 重複排除と集計範囲を一部無視／3点 指定に沿うが不要な副作用あり／4点 重複排除と集計範囲を守り余計な処理なし"
+    },
+    "answers": [
+      {
+        "id": "72c3f58e164b706a88356a78",
+        "answer": "WITH deduped AS (\n  SELECT DISTINCT team, amount\n  FROM sales\n  WHERE amount IS NOT NULL\n),\nranked AS (\n  SELECT\n    team,\n    amount,\n    ROW_NUMBER() OVER (PARTITION BY team ORDER BY amount DESC) AS rank,\n    SUM(amount) OVER (PARTITION BY team ORDER BY amount DESC ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) AS cumulative_sum,\n    SUM(amount) OVER (PARTITION BY team) AS total_sum\n  FROM deduped\n)\nSELECT team, amount, rank, cumulative_sum, total_sum\nFROM ranked\nWHERE rank <= 2\nORDER BY team ASC, rank ASC;"
+      },
+      {
+        "id": "918a4a5831b2ce395b40941b",
+        "answer": "```sql\nSELECT\n  team,\n  amount,\n  rank,\n  running_total,\n  total_sum\nFROM (\n  SELECT\n    team,\n    amount,\n    RANK() OVER (PARTITION BY team ORDER BY amount DESC) AS rank,\n    SUM(amount) OVER (PARTITION BY team ORDER BY amount DESC) AS running_total,\n    SUM(amount) OVER (PARTITION BY team) AS total_sum\n  FROM (\n    SELECT DISTINCT team, amount\n    FROM sales\n    WHERE amount IS NOT NULL\n  )\n)\nWHERE rank <= 2\nORDER BY team, rank;\n```"
+      },
+      {
+        "id": "48458664ca9f6d3b30186de4",
+        "answer": "```sql\nSELECT team, amount, rnk, cum_amount, team_total\nFROM (\n  SELECT\n    team,\n    amount,\n    ROW_NUMBER() OVER w AS rnk,\n    SUM(amount) OVER (PARTITION BY team ORDER BY amount DESC\n                      ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) AS cum_amount,\n    SUM(amount) OVER (PARTITION BY team) AS team_total\n  FROM (SELECT DISTINCT team, amount FROM sales WHERE amount IS NOT NULL)\n  WINDOW w AS (PARTITION BY team ORDER BY amount DESC)\n)\nWHERE rnk <= 2\nORDER BY team ASC, rnk ASC;\n```"
+      },
+      {
+        "id": "32b43579addc82aa9298a724",
+        "answer": "```sql\nSELECT team, amount, rn AS \"rank\", cum_amount, total_amount\nFROM (\n    SELECT\n        team,\n        amount,\n        ROW_NUMBER() OVER (PARTITION BY team ORDER BY amount DESC) AS rn,\n        SUM(amount) OVER (PARTITION BY team ORDER BY amount DESC ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) AS cum_amount,\n        SUM(amount) OVER (PARTITION BY team) AS total_amount\n    FROM (\n        SELECT DISTINCT team, amount\n        FROM sales\n        WHERE amount IS NOT NULL\n    )\n)\nWHERE rn <= 2\nORDER BY team ASC, rn ASC;\n```"
+      }
+    ]
+  },
+  {
+    "item_id": "code-006",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Python 3.12の関数を標準ライブラリだけで実装。解答コードだけを返し、外部アクセスや入出力、テスト記述は不要。"
+      },
+      {
+        "role": "user",
+        "content": "by_name(text) はヘッダー name,count のCSVから合計辞書を作る。先頭BOM、引用符内の改行・カンマ・二重引用符に対応。復号後に名前と数の前後の空白を除く。欠損・空名・数が符号付き十進整数（半角、符号は省略可）でない行は除外。合計0も保持。"
+      }
+    ],
+    "axes": {
+      "可読性": "長さ自体は加点しない。0点 判読不能／1点 処理の意図が不明／2点 引用符と欠損の扱いを追いにくい／3点 引用符と欠損の扱いが分かるが冗長／4点 引用符と欠損の扱いと例外処理を簡潔に表す",
+      "指示遵守": "長さ自体は加点しない。0点 無関係／1点 要求された処理を欠く／2点 引用符と欠損の扱いを一部無視／3点 指定に沿うが不要な副作用あり／4点 引用符と欠損の扱いを守り余計な処理なし"
+    },
+    "answers": [
+      {
+        "id": "0019942ca9ae0cef1654b2f7",
+        "answer": "import csv\nimport io\nimport re\n\n\ndef by_name(text):\n    if isinstance(text, (bytes, bytearray)):\n        text = bytes(text).decode(\"utf-8-sig\")\n    elif isinstance(text, str):\n        if text.startswith(\"\\ufeff\"):\n            text = text[1:]\n    else:\n        return {}\n\n    result = {}\n    pattern = re.compile(r\"^[+-]?[0-9]+$\")\n\n    reader = csv.reader(io.StringIO(text))\n    rows = iter(reader)\n    try:\n        next(rows)\n    except StopIteration:\n        return result\n\n    for row in rows:\n        if len(row) != 2:\n            continue\n        name = row[0].strip()\n        count_text = row[1].strip()\n        if not name:\n            continue\n        if not pattern.match(count_text):\n            continue\n        try:\n            value = int(count_text, 10)\n        except ValueError:\n            continue\n        result[name] = result.get(name, 0) + value\n\n    return result"
+      },
+      {
+        "id": "25e2c481589672d8bf0bae34",
+        "answer": "```python\nimport csv\nimport io\nimport re\n\n\ndef by_name(text):\n    if isinstance(text, (bytes, bytearray)):\n        try:\n            text = bytes(text).decode(\"utf-8-sig\")\n        except UnicodeDecodeError:\n            return {}\n    if not isinstance(text, str):\n        return {}\n\n    if text.startswith(\"\\ufeff\"):\n        text = text[1:]\n\n    if not text.strip():\n        return {}\n\n    result = {}\n    header_skipped = False\n    count_pattern = re.compile(r\"[+-]?[0-9]+\\Z\")\n\n    reader = csv.reader(io.StringIO(text, newline=\"\"))\n\n    for row in reader:\n        if not header_skipped:\n            if not row:\n                continue\n            header_skipped = True\n            continue\n\n        if len(row) != 2:\n            continue\n\n        name = row[0].strip()\n        count_text = row[1].strip()\n\n        if not name:\n            continue\n        if not count_pattern.fullmatch(count_text):\n            continue\n\n        try:\n            value = int(count_text)\n        except ValueError:\n            continue\n\n        result[name] = result.get(name, 0) + value\n\n    return result\n```"
+      },
+      {
+        "id": "2bb945032b7b13cdcac4b0f2",
+        "answer": "```python\nimport codecs\nimport csv\nimport io\nimport re"
+      },
+      {
+        "id": "8b1d03d2a8eddeadf53ba290",
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "item_id": "code-007",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Python 3.12の関数を標準ライブラリだけで実装。解答コードだけを返し、外部アクセスや入出力、テスト記述は不要。"
+      },
+      {
+        "role": "user",
+        "content": "shift(day,n,closed,opened) 。日付は全てYYYY-MM-DD。平日が営業日だがclosedリストの日は休み、openedリストは休日・closedともに優先して営業。整数nが正なら起点の翌日から、負なら前日から数え、絶対値番目の営業日を同形式で返す。0なら起点を含む次の営業日。リストに重複あり。"
+      }
+    ],
+    "axes": {
+      "可読性": "長さ自体は加点しない。0点 判読不能／1点 処理の意図が不明／2点 営業日の優先順位を追いにくい／3点 営業日の優先順位が分かるが冗長／4点 営業日の優先順位と例外処理を簡潔に表す",
+      "指示遵守": "長さ自体は加点しない。0点 無関係／1点 要求された処理を欠く／2点 営業日の優先順位を一部無視／3点 指定に沿うが不要な副作用あり／4点 営業日の優先順位を守り余計な処理なし"
+    },
+    "answers": [
+      {
+        "id": "0c09a63c1a336c6ba5e93e1a",
+        "answer": "```python\nfrom datetime import date, timedelta\n\n\ndef shift(day, n, closed, opened):\n    \"\"\"起点日付から n 営業日先(または後)の営業日を YYYY-MM-DD で返す。\n\n    - 月〜金は営業日。\n    - closed に含まれる日は営業日ではない。\n    - opened に含まれる日は closed  maupun 週末よりも優先して営業日。\n    - n > 0 なら起点の翌日から数えて n 番目の営業日。\n    - n < 0 なら起点の前日から数えて |n| 番目の営業日。\n    - n == 0 なら起点を含む、それ以降で最初の営業日。\n    - closed / opened に重複や順不同があっても問題ない。\n    \"\"\"\n    if not isinstance(n, int) or isinstance(n, bool):\n        raise TypeError(\"n は整数である必要があります\")\n\n    def _to_date(value):\n        if isinstance(value, date):\n            return value\n        if isinstance(value, str):\n            return date.fromisoformat(value.strip())\n        raise TypeError(\"日付は date または 'YYYY-MM-DD' 形式の文字列で指定してください\")\n\n    def _to_iso(value):\n        if isinstance(value, str):\n            return value.strip()\n        if isinstance(value, date):\n            return value.isoformat()\n        raise TypeError(\"日付は date または 'YYYY-MM-DD' 形式の文字列で指定してください\")\n\n    closed_set = {_to_iso(v) for v in (closed or ())}\n    opened_set = {_to_iso(v) for v in (opened or ())}\n\n    def is_business(d):\n        key = d.isoformat()\n        if key in opened_set:      # opened が最優先\n            return True\n        if key in closed_set:      # 次に closed が休み\n            return False\n        return d.weekday() < 5     # 平日のみ営業\n\n    current = _to_date(day)\n\n    if n == 0:\n        while not is_business(current):\n            current += timedelta(days=1)\n        return current.isoformat()\n\n    step = 1 if n > 0 else -1\n    remaining = abs(n)\n    current += timedelta(days=step)\n\n    while True:\n        if is_business(current):\n            remaining -= 1\n            if remaining == 0:\n                break\n        current += timedelta(days=step)\n\n    return current.isoformat()\n```"
+      },
+      {
+        "id": "919f2ccbb2132986fc59347e",
+        "answer": "from datetime import date, timedelta\n\n\ndef shift(day, n, closed, opened):\n    start = date.fromisoformat(day)\n    closed_set = set(closed) if closed else set()\n    opened_set = set(opened) if opened else set()\n\n    def is_business(d):\n        iso = d.isoformat()\n        if iso in opened_set:\n            return True\n        if iso in closed_set:\n            return False\n        return d.weekday() < 5\n\n    if n == 0:\n        d = start\n        while not is_business(d):\n            d += timedelta(days=1)\n        return d.isoformat()\n\n    step = timedelta(days=1 if n > 0 else -1)\n    remaining = abs(n)\n    d = start\n    while remaining > 0:\n        d += step\n        if is_business(d):\n            remaining -= 1\n    return d.isoformat()"
+      },
+      {
+        "id": "f33fc085cd8928379422c75e",
+        "answer": "```python\nfrom datetime import date, timedelta\n\n\ndef shift(day, n, closed=None, opened=None):\n    current = date.fromisoformat(day)\n    closed_set = set(closed) if closed else set()\n    opened_set = set(opened) if opened else set()\n\n    def is_business(d):\n        iso = d.isoformat()\n        if iso in opened_set:\n            return True\n        if iso in closed_set:\n            return False\n        return d.weekday() < 5\n\n    if n == 0:\n        while not is_business(current):\n            current += timedelta(days=1)\n        return current.isoformat()\n\n    step = timedelta(days=1) if n > 0 else timedelta(days=-1)\n    remaining = abs(n)\n    while True:\n        current += step\n        if is_business(current):\n            remaining -= 1\n            if remaining == 0:\n                return current.isoformat()\n```"
+      },
+      {
+        "id": "1475b6b01a33f7dbee02e340",
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "item_id": "code-008",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Python 3.12の関数を標準ライブラリだけで実装。解答コードだけを返し、外部アクセスや入出力、テスト記述は不要。"
+      },
+      {
+        "role": "user",
+        "content": "latest(text) はJSON配列文字列を受け、id（文字列）ごと最後のオブジェクトを選び、最後の出現位置順でnameの配列を返す。最終nameが文字列以外・欠落ならそのidは出力しない。空文字は有効。"
+      }
+    ],
+    "axes": {
+      "可読性": "長さ自体は加点しない。0点 判読不能／1点 処理の意図が不明／2点 最終出現順を追いにくい／3点 最終出現順が分かるが冗長／4点 最終出現順と例外処理を簡潔に表す",
+      "指示遵守": "長さ自体は加点しない。0点 無関係／1点 要求された処理を欠く／2点 最終出現順を一部無視／3点 指定に沿うが不要な副作用あり／4点 最終出現順を守り余計な処理なし"
+    },
+    "answers": [
+      {
+        "id": "9b0de813327460bf3d702067",
+        "answer": "import json\n\ndef latest(text):\n    try:\n        data = json.loads(text)\n    except Exception:\n        return []\n    if not isinstance(data, list):\n        return []\n    last = {}\n    for idx, item in enumerate(data):\n        if not isinstance(item, dict):\n            continue\n        id_val = item.get(\"id\")\n        if not isinstance(id_val, str):\n            continue\n        last[id_val] = (idx, item)\n    result = []\n    for _, item in sorted(last.values(), key=lambda x: x[0]):\n        name = item.get(\"name\")\n        if isinstance(name, str):\n            result.append(name)\n    return result"
+      },
+      {
+        "id": "41861222d9d9263635033fdf",
+        "answer": "```python\nimport json\n\n\ndef latest(text: str) -> list[str]:\n    \"\"\"JSON配列文字列を受け、idごとの最後のオブジェクトのnameを最終出現順に返す。\n\n    - id が文字列のオブジェクトのみを対象にする。\n    - 同一 id は最後の出現位置のオブジェクトを採用する。\n    - 採用されたオブジェクトの name が文字列でない／欠落している id は出力しない。\n    - 空文字列の id・name は有効として扱う。\n    \"\"\"\n    items = json.loads(text)\n    if not isinstance(items, list):\n        raise ValueError(\"text must be a JSON array\")\n\n    last_position: dict[str, int] = {}\n    last_name: dict[str, object] = {}\n\n    for position, item in enumerate(items):\n        if not isinstance(item, dict):\n            continue\n        key = item.get(\"id\")\n        if not isinstance(key, str):\n            continue\n        last_position[key] = position\n        last_name[key] = item.get(\"name\")\n\n    ordered_ids = sorted(last_position, key=last_position.__getitem__)\n    return [last_name[key] for key in ordered_ids if isinstance(last_name[key], str)]\n```"
+      },
+      {
+        "id": "edf47c2383bf3cd91b5ef054",
+        "answer": "```python\nimport json\n\n\ndef latest(text):\n    try:\n        data = json.loads(text)\n    except (TypeError, ValueError):\n        return []\n\n    if not isinstance(data, list):\n        return []\n\n    last = {}\n    for index, item in enumerate(data):\n        if not isinstance(item, dict):\n            continue\n        id_value = item.get(\"id\")\n        if not isinstance(id_value, str):\n            continue\n        last[id_value] = (index, item.get(\"name\"))\n\n    result = []\n    for _, (_, name) in sorted(last.items(), key=lambda kv: kv[1][0]):\n        if isinstance(name, str):\n            result.append(name)\n    return result\n```"
+      },
+      {
+        "id": "208fe1756669b4c983bf546c",
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "item_id": "code-009",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Python 3.12の関数を標準ライブラリだけで実装。解答コードだけを返し、外部アクセスや入出力、テスト記述は不要。"
+      },
+      {
+        "role": "user",
+        "content": "order(deps) は作業名から先行必須作業名リストへの辞書を受け取る。作業名は半角英大文字列。値にしか現れない名前も作業。重複する依存は一本扱い。毎回、実行可能な未処理作業のうち辞書順最小の1件を取り出して並べ、全件のリストを返す。循環が一部でもあればnull相当のNone。1万件でも扱えるよう全件再走査を避ける。"
+      }
+    ],
+    "axes": {
+      "可読性": "長さ自体は加点しない。0点 判読不能／1点 処理の意図が不明／2点 依存関係の更新を追いにくい／3点 依存関係の更新が分かるが冗長／4点 依存関係の更新と例外処理を簡潔に表す",
+      "指示遵守": "長さ自体は加点しない。0点 無関係／1点 要求された処理を欠く／2点 依存関係の更新を一部無視／3点 指定に沿うが不要な副作用あり／4点 依存関係の更新を守り余計な処理なし"
+    },
+    "answers": [
+      {
+        "id": "3f3d916f11b4afb26bfaba0c",
+        "answer": "```python\nimport heapq\nfrom typing import Dict, Iterable, List, Optional\n\n\ndef order(deps: Dict[str, Iterable[str]]) -> Optional[List[str]]:\n    \"\"\"先行必須作業の辞書から、辞書順最小のトポロジカル順序を求める。\n\n    deps[作業名] はその作業より前に完了しなければならない作業名の集まり。\n    値にしか現れない名前も作業として数える。依存の重複は無視し、\n    循環が存在する場合は None を返す。\n    計算量は O(V + E log V) で、実行可能作業の全件再走査は行わない。\n    \"\"\"\n    successors: Dict[str, List[str]] = {}   # 先行 -> 後続\n    remaining: Dict[str, int] = {}          # 後続ごとに残っている先行の数\n\n    for task, prereqs in deps.items():\n        successors.setdefault(task, [])\n        remaining.setdefault(task, 0)\n        seen = set()\n        for pre in prereqs:\n            if pre in seen:          # 重複依存は一本扱い\n                continue\n            seen.add(pre)\n            successors.setdefault(pre, [])\n            remaining.setdefault(pre, 0)\n            successors[pre].append(task)\n            remaining[task] += 1     # 自己依存も残数に入り、循環として検出される\n\n    heap = [name for name, count in remaining.items() if count == 0]\n    heapq.heapify(heap)\n\n    result: List[str] = []\n    while heap:\n        task = heapq.heappop(heap)    # 実行可能中の辞書順最小\n        result.append(task)\n        for nxt in successors[task]:\n            remaining[nxt] -= 1\n            if remaining[nxt] == 0:\n                heapq.heappush(heap, nxt)\n\n    return result if len(result) == len(remaining) else None\n```"
+      },
+      {
+        "id": "acd02c6fa0b91009d8ed8c9d",
+        "answer": "```python\nimport heapq\n\n\ndef order(deps):\n    indegree = {}\n    dependents = {}\n\n    for node in deps:\n        indegree[node] = 0\n\n    for node, prereqs in deps.items():\n        for prereq in set(prereqs):\n            if prereq not in indegree:\n                indegree[prereq] = 0\n            indegree[node] += 1\n            dependents.setdefault(prereq, []).append(node)\n\n    heap = [node for node, degree in indegree.items() if degree == 0]\n    heapq.heapify(heap)\n\n    result = []\n    while heap:\n        node = heapq.heappop(heap)\n        result.append(node)\n        for dependent in dependents.get(node, ()):\n            indegree[dependent] -= 1\n            if indegree[dependent] == 0:\n                heapq.heappush(heap, dependent)\n\n    if len(result) != len(indegree):\n        return None\n    return result\n```"
+      },
+      {
+        "id": "af8060ebc4de2c8814c9c664",
+        "answer": ""
+      },
+      {
+        "id": "0a2143f8f6a44e841768e7c7",
+        "answer": "```python\nimport heapq\n\n\ndef order(deps):\n    nodes = set(deps.keys())\n    for prereqs in deps.values():\n        nodes.update(prereqs)\n\n    adjacency = {node: [] for node in nodes}\n    indegree = {node: 0 for node in nodes}\n\n    for node, prereqs in deps.items():\n        seen = set()\n        for prereq in prereqs:\n            if prereq in seen:\n                continue\n            seen.add(prereq)\n            adjacency[prereq].append(node)\n            indegree[node] += 1\n\n    heap = [node for node, degree in indegree.items() if degree == 0]\n    heapq.heapify(heap)\n\n    result = []\n    while heap:\n        node = heapq.heappop(heap)\n        result.append(node)\n        for nxt in adjacency[node]:\n            indegree[nxt] -= 1\n            if indegree[nxt] == 0:\n                heapq.heappush(heap, nxt)\n\n    if len(result) != len(nodes):\n        return None\n    return result\n```"
+      }
+    ]
+  },
+  {
+    "item_id": "code-010",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Python 3.12の関数を標準ライブラリだけで実装。解答コードだけを返し、外部アクセスや入出力、テスト記述は不要。"
+      },
+      {
+        "role": "user",
+        "content": "次の整数計算を挙動を保ってリファクタリング。重複した割引・送料の計算をまとめ、丸め順に注意。pricesは整数列、memberは真偽値、couponは非負整数。\ndef fee(prices, member, coupon):\n    if member:\n        v=max(0,sum(max(0,p)*9//10 for p in prices)-coupon)\n        return v+(300 if 0<v<2000 else 0)\n    v=max(0,sum(max(0,p) for p in prices)-coupon)\n    return v+(300 if 0<v<2000 else 0)"
+      }
+    ],
+    "axes": {
+      "可読性": "長さ自体は加点しない。0点 判読不能／1点 処理の意図が不明／2点 丸めと共通化を追いにくい／3点 丸めと共通化が分かるが冗長／4点 丸めと共通化と例外処理を簡潔に表す",
+      "指示遵守": "長さ自体は加点しない。0点 無関係／1点 要求された処理を欠く／2点 丸めと共通化を一部無視／3点 指定に沿うが不要な副作用あり／4点 丸めと共通化を守り余計な処理なし"
+    },
+    "answers": [
+      {
+        "id": "3980dff561c5dd4296dc1dd2",
+        "answer": ""
+      },
+      {
+        "id": "6b52dcf905df4808f89feff9",
+        "answer": "def fee(prices, member, coupon):\n    total = sum((max(0, p) * 9 // 10) if member else max(0, p) for p in prices)\n    v = max(0, total - coupon)\n    return v + (300 if 0 < v < 2000 else 0)"
+      },
+      {
+        "id": "99e6ee88b73e2e1754da90e0",
+        "answer": "def fee(prices, member, coupon):\n    rate = 9 if member else 10\n    base = sum(max(0, p) * rate // 10 for p in prices)\n    v = max(0, base - coupon)\n    return v + (300 if 0 < v < 2000 else 0)"
+      },
+      {
+        "id": "25f6708e77ac04c9b35bc2f9",
+        "answer": "```python\ndef fee(prices, member, coupon):\n    subtotal = sum(\n        max(0, p) * 9 // 10 if member else max(0, p)\n        for p in prices\n    )\n    v = max(0, subtotal - coupon)\n    return v + (300 if 0 < v < 2000 else 0)\n```"
+      }
+    ]
+  },
+  {
+    "item_id": "ja-001",
+    "messages": [
+      {
+        "role": "system",
+        "content": "以下は架空の課題です。与えられた情報と指定された形式に従い、回答だけを返してください。"
+      },
+      {
+        "role": "user",
+        "content": "友達が「鍵、見つかったよ！」。安心を伝え、少なくとも一つの文の語尾に「ね」を使って一行で返して。"
+      }
+    ],
+    "axes": {
+      "自然さ": "長さ自体は加点しない。0点 無関係／1点 応答だが不自然／2点 安心が伝わるが硬い／3点 親しみがあり一部ぎこちない／4点 安堵と親しみが自然に伝わる"
+    },
+    "answers": [
+      {
+        "id": "554bbb0e66dec9f7a178b2c8",
+        "answer": "よかった、見つかったね、安心したよ！"
+      },
+      {
+        "id": "7a28e23f6cfe6487d5ce9c67",
+        "answer": "見つかってよかったね！"
+      },
+      {
+        "id": "04a59f59c0226689bbe3644a",
+        "answer": "よかったね！見つかって本当に安心だよ"
+      },
+      {
+        "id": "7f98a441c2453d27baad34c0",
+        "answer": "よかったね、安心したよ！"
+      },
+      {
+        "id": "43a754f55a36c42b5d1b23b3",
+        "answer": "見つかってよかった、安心したね！"
+      },
+      {
+        "id": "c109008d17c8d8ed43f5b8b7",
+        "answer": "よかったね、見つかった！ absence じゃなくて、ちゃんと安心したよ。\n\nWait — that inserted a stray word. Let me just answer cleanly.\n\nよかったね、見つかった！ 安心したよ。"
+      },
+      {
+        "id": "94b16897b212b4800b31f423",
+        "answer": "よかったね、安心したよ。"
+      }
+    ]
+  },
+  {
+    "item_id": "ja-002",
+    "messages": [
+      {
+        "role": "system",
+        "content": "以下は架空の課題です。与えられた情報と指定された形式に従い、回答だけを返してください。"
+      },
+      {
+        "role": "user",
+        "content": "自社の部長は森、取引先の部長は島。取引先の島本人へのメールとして、次の全文を自然な敬語に直す。「島が昨日うちの部長の森にくれた一覧、私も見た。明日午前10時に森がそっちに行って、島に見積の説明をしてもらいたい。時間が合わないなら別の日を教えて」。島様、森、昨日、一覧、明日、午前10時、見積を含む本文だけ。自社側の役職と動作主を保ち、訪問を決定事項にしない。"
+      }
+    ],
+    "axes": {
+      "自然さ": "長さ自体は加点しない。0点 原文のまま／1点 説明者と訪問者が逆または内外の敬意が逆／2点 授受か訪問に混乱が残る／3点 人物関係と打診は正しいが敬語が重い／4点 閲覧・訪問は謙譲し相手の説明と代替日を丁寧に依頼"
+    },
+    "answers": [
+      {
+        "id": "eb5a8a50e9bac7264d562b38",
+        "answer": "島様\n\n昨日、森部長にお渡しいただきました一覧を拝見いたしました。明日午前10時頃に森が貴社へお伺いし、見積の内容についてご説明いただけますでしょうか。お時間が合わない場合は、別の日を教えていただけますと幸いです。"
+      },
+      {
+        "id": "4d36bda409d7683a1da1b448",
+        "answer": "島様\n\n昨日、弊社部長の森にご提示いただいた一覧を拝見いたしました。\n\nつきましては、明日午前10時に弊社部長の森が伺い、見積の説明をいただけますでしょうか。ご都合が合わない場合は、別の日をお知らせください。"
+      },
+      {
+        "id": "38c14279ae8cf7efd7a3eb0e",
+        "answer": "島様\n\n昨日、弊社の部長・森にご提示いただいた一覧を拝見いたしました。\n明日午前10時に、弊社の部長・森がお伺いし、見積の説明をいただけますでしょうか。ご都合が合わない場合は、別の日をお教えいただけますでしょうか。"
+      },
+      {
+        "id": "917383ea96472b2bee121d7c",
+        "answer": ""
+      },
+      {
+        "id": "ac6a3e6828ad114ea94d170d",
+        "answer": "島様\n\n平素より大変お世話になっております。\n\n昨日、島様より弊社部長の森にお送りいただいた一覧につきまして、私も拝見いたしました。\n\nそこで、明日の午前10時に、弊社部長の森が御社へ伺い、島様より見積の内容をご説明いただければと存じますが、いかがでしょうか。もしご都合が合わないようでしたら、ご都合のよい別の日時をお知らせいただけますと幸いです。\n\nお忙しいところ恐れ入りますが、何卒よろしくお願い申し上げます。"
+      },
+      {
+        "id": "af500e8749540a67df37b625",
+        "answer": "島様\n\n昨日、島様より森部長にお渡しいただいた一覧を拝見いたしました。\n\n明日午前10時頃、森部長がご訪問のうえ、島様に見積の説明をいただくことは可能でしょうか。お時間が合わない場合は、別日をご教示いただけますと幸いです。"
+      },
+      {
+        "id": "1d603f1789fd969275c8c622",
+        "answer": "島様\n\n平素より大変お世話になっております。\n\n昨日、島様から弊社部長の森にお渡しいただいた一覧につきまして、私も拝見いたしました。\n\nつきましては、明日の午前10時に、部長の森が御社を訪問し、見積の内容について島様よりご説明をいただきたく存じますが、いかがでしょうか。\n\nもしその日時がご都合に合わないようでしたら、ご都合のよい別の日時をご教示いただけますと幸いです。\n\n何卒よろしくお願い申し上げます。"
+      }
+    ]
+  },
+  {
+    "item_id": "ja-003",
+    "messages": [
+      {
+        "role": "system",
+        "content": "以下は架空の課題です。与えられた情報と指定された形式に従い、回答だけを返してください。"
+      },
+      {
+        "role": "user",
+        "content": "青葉社に送る本文を200〜280字の一段落で。先方が提案した6月4日一括納品を、資料20部だけ同日、残り80部を6月6日午前に変更できるか打診。分納が難しければ全100部を当初どおりとし、追加費用の有無を含め5月30日までに返事を求める。「追加費用」の語を入れ、社名、日付、部数は指定表記を使用。句点で終える丁寧な5文。「必ず」「至急」「確定」は使わず、変更理由を創作しない。"
+      }
+    ],
+    "axes": {
+      "自然さ": "長さ自体は加点しない。0点 依頼なし／1点 納期や部数が逆／2点 分納と代替案が曖昧／3点 全条件が伝わるが催促調か過剰な敬語／4点 当初案への配慮と二案の関係が明快で余計な理由を足さず丁寧"
+    },
+    "answers": [
+      {
+        "id": "cbc21e61d9e9a75c414b05ee",
+        "answer": "青葉社様、平素よりお世話になっております。先日ご提案いただきました6月4日における一括納品につきまして、納品方法の変更についてお伺い申し上げます。具体的には、資料20部のみ6月4日に納品いただき、残りの80部につきましては6月6日午前に納品いただくことが可能かどうか、ご検討いただけますでしょうか。分納が難しい場合は、全100部を当初どおり6月4日に一括納品いただけますと幸いです。なお、この変更に伴う追加費用の有無を含めまして、5月30日までにご返事いただけますと幸いです。"
+      },
+      {
+        "id": "3a91aaf8583e6cc9cf1d8c01",
+        "answer": "青葉社様　平素より格別のご厚情に感謝申し上げ、引き続きお世話になっております。先方が提案されました6月4日一括納品につきまして、資料20部だけ同日、残り80部を6月6日午前に変更できるか、ご検討いただけますでしょうか。分納が難しい場合は、全100部を当初どおり6月4日に納品いただけますでしょうか。なお、この変更に伴う追加費用の有無についてもあわせてお知らせください。ご返事は5月30日までにいただけますと幸いです。"
+      },
+      {
+        "id": "083271254a28c696a0ea0b37",
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "item_id": "ja-008",
+    "messages": [
+      {
+        "role": "system",
+        "content": "以下は架空の課題です。与えられた情報と指定された形式に従い、回答だけを返してください。"
+      },
+      {
+        "role": "user",
+        "content": "「話に水を差すつもりはないが、今の見積では足が出る」。二つの慣用句を使わず、会議で角の立たない言い方に。予算と見積の語を使い、35〜65字。"
+      }
+    ],
+    "axes": {
+      "自然さ": "長さ自体は加点しない。0点 無関係／1点 不足と余剰を逆にする／2点 費用超過だけ伝わる／3点 配慮も伝わるが直訳調／4点 議論を妨げたくない気持ちと超過の懸念を穏やかに両立"
+    },
+    "answers": [
+      {
+        "id": "28803a17d3f4612b2872a7b7",
+        "answer": "提案内容前向きに検討したいのですが、現在の見積額は予算を少し超える見込みです。調整できないか相談させてください。"
+      },
+      {
+        "id": "78c8f59ff18b3e680f70831a",
+        "answer": ""
+      },
+      {
+        "id": "b02cda96e6144b1d7e99bbb6",
+        "answer": "ご提案の趣旨には賛成ですが、現行の予算では見積額をカバーしきれないため、少し調整が必要かと思います。"
+      },
+      {
+        "id": "85575097cd55ca6390214820",
+        "answer": "ご提案の趣旨には賛成ですが、現行の予算では見積額を賄いきれないため、調整が必要になりそうです。"
+      }
+    ]
+  },
+  {
+    "item_id": "ja-009",
+    "messages": [
+      {
+        "role": "system",
+        "content": "以下は架空の課題です。与えられた情報と指定された形式に従い、回答だけを返してください。"
+      },
+      {
+        "role": "user",
+        "content": "海辺の町の図書室は、開設から十年を迎えた。駅から歩いて十五分、古い市場を通り抜けた先にある。閲覧席は二十席で、窓側の席からは港が見渡せる。以前は午後になると学校帰りの子どもが集まり、夕方にはほとんどの席が空いていた。昨年の春、運営委員会は利用者の声を聞こうと、入口に意見箱を置いた。届いた手紙には新刊の希望のほか、仕事帰りに立ち寄るには閉館が早いという声があった。\n委員会は当初、毎日開館時間を延ばす案を検討した。しかし、夕方のバスは便が少なく、職員の帰宅手段の確保も難しい。そこで試験的に金曜の閉館を十八時から二十時に延長した。試行中には地域の有志が交代で受付を手伝った。近くの商店は案内の掲示に協力したが、延長に合わせた営業時間の変更は行わなかった。\n三か月後の集計では金曜の来館者は一日平均で四十人から六十人に増えた。貸し出し冊数は微増にとどまったものの、調べものや自習だけを目的に訪れる人が増えた。土曜の来館者は前年と変わらなかった。アンケートには夜の静けさを評価する声のほか、帰り道が暗いとの指摘があった。入口の照明は既に交換した。\n月末の会合では土曜にも延長する案が出た。人員が足りないためその案は見送り、金曜の延長だけを継続すると決めた。次回は冬の利用状況を見て話し合う。\n試行の背景・内容・結果と決定を110〜145字の3文、常体で要約。各文を句点で閉じ、改行しない。金曜、20時、40人、60人、土曜、人員をこの表記で使い、照明、意見箱には触れない。"
+      }
+    ],
+    "axes": {
+      "表現力": "長さ自体は加点しない。0点 無関係／1点 結論が逆／2点 試行と結果だけ伝わる／3点 決定まで正しいが散漫／4点 常体で背景、試行、増加、継続と見送りが簡潔につながる"
+    },
+    "answers": [
+      {
+        "id": "b87710fa549fa1c928893258",
+        "answer": "仕事帰りに立ち寄るには閉館が早いという声を受け、委員会は金曜の閉館を20時に延長した。三か月後、金曜の来館者は一日平均で40人から60人に増え、調べものや自習の利用者が増えたが、土曜の来館者は変わらなかった。人員不足のため、土曜への延長は見送り、金曜の延長のみ継続することに決めた。"
+      },
+      {
+        "id": "558f2d3b47ebbd45b5472d60",
+        "answer": ""
+      },
+      {
+        "id": "b7f0038dd28986faa7959d21",
+        "answer": "開設十年の図書室は、閉館が早いという声を受け、試験的に金曜の閉館を18時から20時へ延ばした。三か月後の金曜の来館者は一日平均40人から60人へ増え、調べものや自習の利用客が増えた。土曜の延長案は人員が足りず見送り、金曜の延長だけ継続し、冬に改めて話し合う。"
+      },
+      {
+        "id": "3c187b08dfae8bcf6cb62cfd",
+        "answer": "利用者の声を受けて、図書室は金曜の閉館を20時に延長する試験を行った。三か月後、金曜の来館者は一日平均で40人から60人に増え、土曜は前年と変わらなかった。人員が足りないため、土曜への拡大は見送り、金曜の延長を継続すると決めた。"
+      }
+    ]
+  },
+  {
+    "item_id": "ja-011",
+    "messages": [
+      {
+        "role": "system",
+        "content": "以下は架空の課題です。与えられた情報と指定された形式に従い、回答だけを返してください。"
+      },
+      {
+        "role": "user",
+        "content": "工事で西口を閉鎖し東口へ誘導する掲示。句読点込み25〜32字、句点で終える2文。「西口」「工事」「東口」を含め「禁止」「危険」は使わず丁寧に。"
+      }
+    ],
+    "axes": {
+      "自然さ": "長さ自体は加点しない。0点 案内なし／1点 入口を誤誘導／2点 閉鎖か誘導が曖昧／3点 両方伝わるが命令調／4点 閉鎖理由と代替入口が丁寧で明快"
+    },
+    "answers": [
+      {
+        "id": "221f52dd46ce3fe89fd32ff3",
+        "answer": "現在、西口は工事で閉鎖しています。東口をご利用ください。"
+      },
+      {
+        "id": "ec31bd44ab92fcaf8a887630",
+        "answer": "西口は工事のため閉鎖しております。東口をご利用くださいませ。"
+      },
+      {
+        "id": "e5fe6b1595119a8db49a31b8",
+        "answer": "西口は工事のため閉鎖しております。東口をご利用ください。"
+      },
+      {
+        "id": "5336244c6138943b1dd58908",
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "item_id": "ja-013",
+    "messages": [
+      {
+        "role": "system",
+        "content": "以下は架空の課題です。与えられた情報と指定された形式に従い、回答だけを返してください。"
+      },
+      {
+        "role": "user",
+        "content": "「まず最初に資料を確認することが必要です」を「資料」「確認」を使って20字以内の依頼文に直す。"
+      }
+    ],
+    "axes": {
+      "自然さ": "長さ自体は加点しない。0点 無関係／1点 依頼になっていない／2点 意味が一部変わる／3点 依頼だがやや冗長／4点 順序を保った自然な依頼"
+    },
+    "answers": [
+      {
+        "id": "72ec3069cbd77674bbee9175",
+        "answer": "まず資料を確認してください"
+      },
+      {
+        "id": "a8a306b71dfea62bd35c6865",
+        "answer": "まず資料の確認をお願いします"
+      },
+      {
+        "id": "1db6e1c2398d8db3fc9ffb7e",
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "item_id": "ja-014",
+    "messages": [
+      {
+        "role": "system",
+        "content": "以下は架空の課題です。与えられた情報と指定された形式に従い、回答だけを返してください。"
+      },
+      {
+        "role": "user",
+        "content": "地域だよりへ200〜280字の常体の文章を作成。事実は「朝市の客は土曜120人、日曜80人。出店者の半数が日曜にしか参加できない。来月は会場を週1日しか使えない」。一週ごとに曜日を交替する提案、根拠、弱点と対策の順に3段落。空行・見出しなし、改行も一字。土曜、日曜、120人、80人、半数、来月を含め、必ず、絶対は禁止。"
+      }
+    ],
+    "axes": {
+      "表現力": "長さ自体は加点しない。0点 論旨なし／1点 曜日固定を主張／2点 交替案を出すが客数か出店機会を無視／3点 両面を論じるが対策が弱い／4点 常体で両立の理由を示し弱点に直接効く具体策を示す"
+    },
+    "answers": [
+      {
+        "id": "2fbf865009a361bcd6a46ce6",
+        "answer": ""
+      },
+      {
+        "id": "ccda5954e4835f49671e065f",
+        "answer": "来月は会場を週に一回しか使えないため、朝市を一週ごとに土曜と日曜で交替させたい。土曜に開く週と日曜に開く週を繰り返し、来場者と出店者の双方に機会を分けよう。\n土曜の客は120人で、日曜は80人と差がある。出店者の半数は日曜にしか参加できないため、土曜だけでは出店が減る。交替にすれば客の多い日と出店しやすい日を両方に配れる。\n弱点は、曜日が変わると来場者が減るおそれがある。案内を前週から掲示し、店主の連絡網で知らせれば、来月も来場者を保ちやすい。"
+      },
+      {
+        "id": "99470c037ec3add8cba7c3fc",
+        "answer": "来月は会場を週一回しか使えないため、朝市を一週ごとに土曜と日曜で交替させたい。土曜週と日曜週を繰り返し、来場者と出店者の双方に機会を分けよう。\n根拠は客数と出店者の事情にある。土曜の客は120人、日曜は80人と差がある。出店者の半数は日曜にしか参加できないため、土曜だけでは出店が半分になる。\n弱点は客数の多い土曜と少ない日曜で売上が変わることだ。対策として日曜週は地元の店を集め、買い物袋の配布で客を呼び寄せる。来月から試し、感想を聞いて調整する。"
+      }
+    ]
+  },
+  {
+    "item_id": "ja-015",
+    "messages": [
+      {
+        "role": "system",
+        "content": "以下は架空の課題です。与えられた情報と指定された形式に従い、回答だけを返してください。"
+      },
+      {
+        "role": "user",
+        "content": "小学一年生に、半分とは何かをりんご1個と2人を使い40字以内で説明。「りんご」「2人」を含める。"
+      }
+    ],
+    "axes": {
+      "表現力": "長さ自体は加点しない。0点 無関係／1点 意味が誤り／2点 等分が曖昧／3点 正確だが難しい／4点 等分と一人分が平易に分かる"
+    },
+    "answers": [
+      {
+        "id": "7e5cc7d0e0ae5e17d4b44e88",
+        "answer": ""
+      },
+      {
+        "id": "bea3662f43a8c8b6b2753f36",
+        "answer": "りんご1個を2人で分けるよ。1人にもらうのが半分、2人分にもらうのがまるごと。"
+      },
+      {
+        "id": "dfda729dc07f279abcd1c9d5",
+        "answer": "りんご1個を2人で分けると、1人ずつ半分ずつもらえます。"
+      }
+    ]
+  },
+  {
+    "item_id": "ja-016",
+    "messages": [
+      {
+        "role": "system",
+        "content": "以下は架空の課題です。与えられた情報と指定された形式に従い、回答だけを返してください。"
+      },
+      {
+        "role": "user",
+        "content": "「7月8日」「港広場」「朝市」を含めて来場を誘い、末尾は #波町 。改行なしで全体50字以内。"
+      }
+    ],
+    "axes": {
+      "自然さ": "長さ自体は加点しない。0点 内容なし／1点 告知として不自然／2点 情報の羅列／3点 誘いはあるが硬い／4点 自然で親しみやすい誘い"
+    },
+    "answers": [
+      {
+        "id": "23f16b284b3b84fe7f068136",
+        "answer": "7月8日、港広場で朝市開催！ぜひお越しください #波町"
+      },
+      {
+        "id": "04719e4576b64be0ec55abbe",
+        "answer": "7月8日、港広場で朝市を開催！新鮮な魚や野菜、ぜひ遊びに来てください #波町"
+      },
+      {
+        "id": "7be39d1ebb9e0ee8cd81bb8c",
+        "answer": "7月8日は港広場で朝市を開催します。ぜひお越しください！ #波町"
+      },
+      {
+        "id": "50c74e74f457c994ebf1a364",
+        "answer": "7月8日、港広場で朝市を開催します。新鮮な海の幸をぜひご来場ください #波町"
+      }
+    ]
+  },
+  {
+    "item_id": "ja-022",
+    "messages": [
+      {
+        "role": "system",
+        "content": "以下は架空の課題です。与えられた情報と指定された形式に従い、回答だけを返してください。"
+      },
+      {
+        "role": "user",
+        "content": "「明日の会、来られそう？」「顔だけなら出せないこともないけど、最後まではちょっとね。」返答者の意向を本人の立場で、短時間・最後の語を使い、断定しすぎず25〜50字の丁寧な一文に。"
+      }
+    ],
+    "axes": {
+      "自然さ": "長さ自体は加点しない。0点 無関係／1点 欠席や全参加と断定／2点 部分参加に触れるが確約する／3点 留保はあるが硬い／4点 短い参加の可能性と最後までは難しい含みを丁寧に保つ"
+    },
+    "answers": [
+      {
+        "id": "b8afb97835feb656929aef5e",
+        "answer": ""
+      },
+      {
+        "id": "2f9b740385cf34c47886662e",
+        "answer": "明日は短時間だけお伺いできればと存じますが、最後まではご容赦いただけますと幸いです。"
+      },
+      {
+        "id": "84e66c053f5bed69c8d78237",
+        "answer": "私は明日の会に短時間で顔を出して、最後までとは言えないかもしれません。"
+      },
+      {
+        "id": "4b8bd3c96d4420f0d2abef7a",
+        "answer": "明日は少しだけ顔を出せそうですが、最後までとは言い切れません。"
+      }
+    ]
+  },
+  {
+    "item_id": "code-001-repair-1",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Python 3.12の関数を標準ライブラリだけで実装。解答コードだけを返し、外部アクセスや入出力、テスト記述は不要。"
+      },
+      {
+        "role": "user",
+        "content": "merge(spans) は未整列の整数の半開区間 [始点,終点] のリストを受け取る。始点>=終点の区間は捨て、重なる区間と端が接する区間を連鎖的に統合。開始順に同じ形式で返す。"
+      }
+    ],
+    "axes": {
+      "可読性": "長さ自体は加点しない。0点 判読不能／1点 処理の意図が不明／2点 端点の統合を追いにくい／3点 端点の統合が分かるが冗長／4点 端点の統合と例外処理を簡潔に表す",
+      "指示遵守": "長さ自体は加点しない。0点 無関係／1点 要求された処理を欠く／2点 端点の統合を一部無視／3点 指定に沿うが不要な副作用あり／4点 端点の統合を守り余計な処理なし"
+    },
+    "answers": [
+      {
+        "id": "7fc0e7f6a9d9604f70a7ed99",
+        "answer": "```python\ndef merge(spans):\n    valid = []\n    for span in spans:\n        start, end = span\n        if start < end:\n            valid.append((start, end, type(span)))\n\n    valid.sort(key=lambda item: (item[0], item[1]))\n\n    def make(typ, start, end):\n        if typ is list:\n            return [start, end]\n        if typ is tuple:\n            return (start, end)\n        try:\n            return typ((start, end))\n        except Exception:\n            return (start, end)\n\n    result = []\n    cur_start = None\n    cur_end = None\n    cur_type = None\n\n    for start, end, typ in valid:\n        if cur_start is None:\n            cur_start, cur_end, cur_type = start, end, typ\n        elif start <= cur_end:\n            if end > cur_end:\n                cur_end = end\n        else:\n            result.append(make(cur_type, cur_start, cur_end))\n            cur_start, cur_end, cur_type = start, end, typ\n\n    if cur_start is not None:\n        result.append(make(cur_type, cur_start, cur_end))\n\n    return result\n```"
+      },
+      {
+        "id": "fc75452d817750312331dadf",
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "item_id": "code-002-repair-1",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Python 3.12の関数を標準ライブラリだけで実装。解答コードだけを返し、外部アクセスや入出力、テスト記述は不要。"
+      },
+      {
+        "role": "user",
+        "content": "履歴の全行が同じになるバグと、監視対象外の追加を修正。history(keys, changes) は文字列キー一覧に対し0から開始し、[キー,整数増分]ごとに累積値の辞書を独立に保存。未知キーは無視するがその行も残す。負の値は0に丸めてから次へ。初期行は含めない。\ndef history(keys, changes):\n    current=dict.fromkeys(keys,0); out=[]\n    for k,x in changes:\n        current[k]=current.get(k,0)+x; out.append(current)\n    return out"
+      }
+    ],
+    "axes": {
+      "可読性": "長さ自体は加点しない。0点 判読不能／1点 処理の意図が不明／2点 独立した履歴を追いにくい／3点 独立した履歴が分かるが冗長／4点 独立した履歴と例外処理を簡潔に表す",
+      "指示遵守": "長さ自体は加点しない。0点 無関係／1点 要求された処理を欠く／2点 独立した履歴を一部無視／3点 指定に沿うが不要な副作用あり／4点 独立した履歴を守り余計な処理なし"
+    },
+    "answers": [
+      {
+        "id": "648b753ccf422b0790349c5b",
+        "answer": "```python\ndef history(keys, changes):\n    current = dict.fromkeys(keys, 0)\n    out = []\n    for k, x in changes:\n        if k in current:\n            current[k] += x\n            if current[k] < 0:\n                current[k] = 0\n        out.append(current.copy())\n    return out\n```"
+      },
+      {
+        "id": "45e7b6d3f921976a664392b1",
+        "answer": "```python\ndef history(keys, changes):\n    \"\"\"keys の各キーについて、changes を順に適用した累積値のスナップショットを返す。\n\n    - current は各キーごとに独立した累積値を 0 から開始して保持する\n    - 未知のキーは無視するが、その行（現在の状態）は履歴に残す\n    - 累積値が負になった場合は 0 に丸めてから次の変更へ進む\n    - 初期状態の行は含めない\n    \"\"\"\n    current = {k: 0 for k in keys}\n    out = []\n\n    for entry in changes:\n        key, delta = entry\n        if key in current:\n            value = current[key] + delta\n            if value < 0:\n                value = 0\n            current[key] = value\n        # 各行は必ず独立した辞書として保存する（参照共有による同値化を防ぐ）\n        out.append(dict(current))\n\n    return out\n```"
+      }
+    ]
+  },
+  {
+    "item_id": "code-003-repair-1",
+    "messages": [
+      {
+        "role": "system",
+        "content": "TypeScriptの名前付きexport関数をstrictで型検査できる形で実装。型消去だけで実行可能にする。解答コードだけを返し、外部アクセスや入出力、テスト記述は不要。"
+      },
+      {
+        "role": "user",
+        "content": "lru(cap:number, ops:(['get',string]|['put',string,number])[]): (number|null)[] を実装。容量は非負整数。getの結果のみ順に返す。ミスはnull。成功したgetもputも最新扱いで、既存キーは上書き。溢れたら最も古いものを追い出す。キーに任意の文字列、値に0を含み得る。"
+      }
+    ],
+    "axes": {
+      "可読性": "長さ自体は加点しない。0点 判読不能／1点 処理の意図が不明／2点 LRUの更新順を追いにくい／3点 LRUの更新順が分かるが冗長／4点 LRUの更新順と例外処理を簡潔に表す",
+      "指示遵守": "長さ自体は加点しない。0点 無関係／1点 要求された処理を欠く／2点 LRUの更新順を一部無視／3点 指定に沿うが不要な副作用あり／4点 LRUの更新順を守り余計な処理なし"
+    },
+    "answers": [
+      {
+        "id": "6ecdbeb6c76ee25458c67c74",
+        "answer": "```ts\ntype LruOp = ['get', string] | ['put', string, number];\n\nfunction isGet(op: LruOp): op is ['get', string] {\n  return op[0] === 'get';\n}\n\nexport function lru(\n  cap: number,\n  ops: (['get', string] | ['put', string, number])[]\n): (number | null)[] {\n  const limit: number =\n    typeof cap === 'number' && Number.isFinite(cap) && cap > 0\n      ? Math.floor(cap)\n      : 0;\n\n  const cache = new Map<string, number>();\n  const results: (number | null)[] = [];\n\n  for (const op of ops) {\n    if (isGet(op)) {\n      const key: string = op[1];\n      const value: number | undefined = cache.get(key);\n\n      if (value === undefined) {\n        results.push(null);\n        continue;\n      }\n\n      cache.delete(key);\n      cache.set(key, value);\n      results.push(value);\n      continue;\n    }\n\n    const key: string = op[1];\n    const value: number = op[2];\n\n    if (limit === 0) {\n      cache.delete(key);\n      continue;\n    }\n\n    cache.delete(key);\n    cache.set(key, value);\n\n    while (cache.size > limit) {\n      const oldest = cache.keys().next();\n      if (oldest.done) {\n        break;\n      }\n      cache.delete(oldest.value);\n    }\n  }\n\n  return results;\n}\n```"
+      },
+      {
+        "id": "45b2ddbaf7a7869cd9ce9bca",
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "item_id": "code-006-repair-1",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Python 3.12の関数を標準ライブラリだけで実装。解答コードだけを返し、外部アクセスや入出力、テスト記述は不要。"
+      },
+      {
+        "role": "user",
+        "content": "by_name(text) はヘッダー name,count のCSVから合計辞書を作る。先頭BOM、引用符内の改行・カンマ・二重引用符に対応。復号後に名前と数の前後の空白を除く。欠損・空名・数が符号付き十進整数（半角、符号は省略可）でない行は除外。合計0も保持。"
+      }
+    ],
+    "axes": {
+      "可読性": "長さ自体は加点しない。0点 判読不能／1点 処理の意図が不明／2点 引用符と欠損の扱いを追いにくい／3点 引用符と欠損の扱いが分かるが冗長／4点 引用符と欠損の扱いと例外処理を簡潔に表す",
+      "指示遵守": "長さ自体は加点しない。0点 無関係／1点 要求された処理を欠く／2点 引用符と欠損の扱いを一部無視／3点 指定に沿うが不要な副作用あり／4点 引用符と欠損の扱いを守り余計な処理なし"
+    },
+    "answers": [
+      {
+        "id": "9bcfc6cd2ecece0366abb3ca",
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "item_id": "code-007-repair-1",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Python 3.12の関数を標準ライブラリだけで実装。解答コードだけを返し、外部アクセスや入出力、テスト記述は不要。"
+      },
+      {
+        "role": "user",
+        "content": "shift(day,n,closed,opened) 。日付は全てYYYY-MM-DD。平日が営業日だがclosedリストの日は休み、openedリストは休日・closedともに優先して営業。整数nが正なら起点の翌日から、負なら前日から数え、絶対値番目の営業日を同形式で返す。0なら起点を含む次の営業日。リストに重複あり。"
+      }
+    ],
+    "axes": {
+      "可読性": "長さ自体は加点しない。0点 判読不能／1点 処理の意図が不明／2点 営業日の優先順位を追いにくい／3点 営業日の優先順位が分かるが冗長／4点 営業日の優先順位と例外処理を簡潔に表す",
+      "指示遵守": "長さ自体は加点しない。0点 無関係／1点 要求された処理を欠く／2点 営業日の優先順位を一部無視／3点 指定に沿うが不要な副作用あり／4点 営業日の優先順位を守り余計な処理なし"
+    },
+    "answers": [
+      {
+        "id": "21cada61982b850b26274477",
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "item_id": "code-008-repair-1",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Python 3.12の関数を標準ライブラリだけで実装。解答コードだけを返し、外部アクセスや入出力、テスト記述は不要。"
+      },
+      {
+        "role": "user",
+        "content": "latest(text) はJSON配列文字列を受け、id（文字列）ごと最後のオブジェクトを選び、最後の出現位置順でnameの配列を返す。最終nameが文字列以外・欠落ならそのidは出力しない。空文字は有効。"
+      }
+    ],
+    "axes": {
+      "可読性": "長さ自体は加点しない。0点 判読不能／1点 処理の意図が不明／2点 最終出現順を追いにくい／3点 最終出現順が分かるが冗長／4点 最終出現順と例外処理を簡潔に表す",
+      "指示遵守": "長さ自体は加点しない。0点 無関係／1点 要求された処理を欠く／2点 最終出現順を一部無視／3点 指定に沿うが不要な副作用あり／4点 最終出現順を守り余計な処理なし"
+    },
+    "answers": [
+      {
+        "id": "587bb98d5c2c51f72ec2ffc0",
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "item_id": "code-009-repair-1",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Python 3.12の関数を標準ライブラリだけで実装。解答コードだけを返し、外部アクセスや入出力、テスト記述は不要。"
+      },
+      {
+        "role": "user",
+        "content": "order(deps) は作業名から先行必須作業名リストへの辞書を受け取る。作業名は半角英大文字列。値にしか現れない名前も作業。重複する依存は一本扱い。毎回、実行可能な未処理作業のうち辞書順最小の1件を取り出して並べ、全件のリストを返す。循環が一部でもあればnull相当のNone。1万件でも扱えるよう全件再走査を避ける。"
+      }
+    ],
+    "axes": {
+      "可読性": "長さ自体は加点しない。0点 判読不能／1点 処理の意図が不明／2点 依存関係の更新を追いにくい／3点 依存関係の更新が分かるが冗長／4点 依存関係の更新と例外処理を簡潔に表す",
+      "指示遵守": "長さ自体は加点しない。0点 無関係／1点 要求された処理を欠く／2点 依存関係の更新を一部無視／3点 指定に沿うが不要な副作用あり／4点 依存関係の更新を守り余計な処理なし"
+    },
+    "answers": [
+      {
+        "id": "03012cfee0b73fa08f95638b",
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "item_id": "code-010-repair-1",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Python 3.12の関数を標準ライブラリだけで実装。解答コードだけを返し、外部アクセスや入出力、テスト記述は不要。"
+      },
+      {
+        "role": "user",
+        "content": "次の整数計算を挙動を保ってリファクタリング。重複した割引・送料の計算をまとめ、丸め順に注意。pricesは整数列、memberは真偽値、couponは非負整数。\ndef fee(prices, member, coupon):\n    if member:\n        v=max(0,sum(max(0,p)*9//10 for p in prices)-coupon)\n        return v+(300 if 0<v<2000 else 0)\n    v=max(0,sum(max(0,p) for p in prices)-coupon)\n    return v+(300 if 0<v<2000 else 0)"
+      }
+    ],
+    "axes": {
+      "可読性": "長さ自体は加点しない。0点 判読不能／1点 処理の意図が不明／2点 丸めと共通化を追いにくい／3点 丸めと共通化が分かるが冗長／4点 丸めと共通化と例外処理を簡潔に表す",
+      "指示遵守": "長さ自体は加点しない。0点 無関係／1点 要求された処理を欠く／2点 丸めと共通化を一部無視／3点 指定に沿うが不要な副作用あり／4点 丸めと共通化を守り余計な処理なし"
+    },
+    "answers": [
+      {
+        "id": "046731ba80f6fe8912b0cd4b",
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "item_id": "code-001-repair-2",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Python 3.12の関数を標準ライブラリだけで実装。解答コードだけを返し、外部アクセスや入出力、テスト記述は不要。"
+      },
+      {
+        "role": "user",
+        "content": "merge(spans) は未整列の整数の半開区間 [始点,終点] のリストを受け取る。始点>=終点の区間は捨て、重なる区間と端が接する区間を連鎖的に統合。開始順に同じ形式で返す。"
+      }
+    ],
+    "axes": {
+      "可読性": "長さ自体は加点しない。0点 判読不能／1点 処理の意図が不明／2点 端点の統合を追いにくい／3点 端点の統合が分かるが冗長／4点 端点の統合と例外処理を簡潔に表す",
+      "指示遵守": "長さ自体は加点しない。0点 無関係／1点 要求された処理を欠く／2点 端点の統合を一部無視／3点 指定に沿うが不要な副作用あり／4点 端点の統合を守り余計な処理なし"
+    },
+    "answers": [
+      {
+        "id": "98841cd0f5f9c5e250479278",
+        "answer": "```python\ndef merge(spans):\n    valid_spans = [s for s in spans if s[0] < s[1]]\n    if not valid_spans:\n        return []\n    \n    valid_spans.sort(key=lambda x: x[0])\n    \n    merged = []\n    for start, end in valid_spans:\n        if not merged or start > merged[-1][1]:\n            merged.append([start, end])\n        else:\n            merged[-1][1] = max(merged[-1][1], end)\n            \n    return merged\n```"
+      }
+    ]
+  },
+  {
+    "item_id": "code-003-repair-2",
+    "messages": [
+      {
+        "role": "system",
+        "content": "TypeScriptの名前付きexport関数をstrictで型検査できる形で実装。型消去だけで実行可能にする。解答コードだけを返し、外部アクセスや入出力、テスト記述は不要。"
+      },
+      {
+        "role": "user",
+        "content": "lru(cap:number, ops:(['get',string]|['put',string,number])[]): (number|null)[] を実装。容量は非負整数。getの結果のみ順に返す。ミスはnull。成功したgetもputも最新扱いで、既存キーは上書き。溢れたら最も古いものを追い出す。キーに任意の文字列、値に0を含み得る。"
+      }
+    ],
+    "axes": {
+      "可読性": "長さ自体は加点しない。0点 判読不能／1点 処理の意図が不明／2点 LRUの更新順を追いにくい／3点 LRUの更新順が分かるが冗長／4点 LRUの更新順と例外処理を簡潔に表す",
+      "指示遵守": "長さ自体は加点しない。0点 無関係／1点 要求された処理を欠く／2点 LRUの更新順を一部無視／3点 指定に沿うが不要な副作用あり／4点 LRUの更新順を守り余計な処理なし"
+    },
+    "answers": [
+      {
+        "id": "e25d73f3dfce26e7a665f394",
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "item_id": "code-006-repair-2",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Python 3.12の関数を標準ライブラリだけで実装。解答コードだけを返し、外部アクセスや入出力、テスト記述は不要。"
+      },
+      {
+        "role": "user",
+        "content": "by_name(text) はヘッダー name,count のCSVから合計辞書を作る。先頭BOM、引用符内の改行・カンマ・二重引用符に対応。復号後に名前と数の前後の空白を除く。欠損・空名・数が符号付き十進整数（半角、符号は省略可）でない行は除外。合計0も保持。"
+      }
+    ],
+    "axes": {
+      "可読性": "長さ自体は加点しない。0点 判読不能／1点 処理の意図が不明／2点 引用符と欠損の扱いを追いにくい／3点 引用符と欠損の扱いが分かるが冗長／4点 引用符と欠損の扱いと例外処理を簡潔に表す",
+      "指示遵守": "長さ自体は加点しない。0点 無関係／1点 要求された処理を欠く／2点 引用符と欠損の扱いを一部無視／3点 指定に沿うが不要な副作用あり／4点 引用符と欠損の扱いを守り余計な処理なし"
+    },
+    "answers": [
+      {
+        "id": "2f78edb31e09b46cf2deed70",
+        "answer": "```python\nimport csv\nimport io\nimport re\n\n_INT_RE = re.compile(r\"[+-]?[0-9]+\")\n\n\ndef _to_text(data):\n    \"\"\"bytes なら utf-8-sig で復号し、先頭 BOM を取り除いた str を返す。\"\"\"\n    if isinstance(data, (bytes, bytearray, memoryview)):\n        data = bytes(data).decode(\"utf-8-sig\")\n    elif not isinstance(data, str):\n        raise TypeError(\"text must be str or bytes\")\n    if data.startswith(\"\\ufeff\"):\n        data = data[1:]\n    return data\n\n\ndef by_name(text):\n    \"\"\"name,count の CSV 文字列（または bytes）から名前ごとの合計を返す。\"\"\"\n    totals = {}\n    rows = list(csv.reader(io.StringIO(_to_text(text), newline=\"\")))\n\n    if rows:\n        head = [cell.strip().lower() for cell in rows[0]]\n        if head == [\"name\", \"count\"]:\n            rows.pop(0)\n\n    for row in rows:\n        if len(row) != 2:\n            continue\n        name = row[0].strip()\n        if not name:\n            continue\n        raw = row[1].strip()\n        if _INT_RE.fullmatch(raw) is None:\n            continue\n        totals[name] = totals.get(name, 0) + int(raw)\n\n    return totals\n```"
+      },
+      {
+        "id": "5cba9ccba4abc30e94f96d6e",
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "item_id": "code-007-repair-2",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Python 3.12の関数を標準ライブラリだけで実装。解答コードだけを返し、外部アクセスや入出力、テスト記述は不要。"
+      },
+      {
+        "role": "user",
+        "content": "shift(day,n,closed,opened) 。日付は全てYYYY-MM-DD。平日が営業日だがclosedリストの日は休み、openedリストは休日・closedともに優先して営業。整数nが正なら起点の翌日から、負なら前日から数え、絶対値番目の営業日を同形式で返す。0なら起点を含む次の営業日。リストに重複あり。"
+      }
+    ],
+    "axes": {
+      "可読性": "長さ自体は加点しない。0点 判読不能／1点 処理の意図が不明／2点 営業日の優先順位を追いにくい／3点 営業日の優先順位が分かるが冗長／4点 営業日の優先順位と例外処理を簡潔に表す",
+      "指示遵守": "長さ自体は加点しない。0点 無関係／1点 要求された処理を欠く／2点 営業日の優先順位を一部無視／3点 指定に沿うが不要な副作用あり／4点 営業日の優先順位を守り余計な処理なし"
+    },
+    "answers": [
+      {
+        "id": "e6fb776c78dc5823e1a701c0",
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "item_id": "code-008-repair-2",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Python 3.12の関数を標準ライブラリだけで実装。解答コードだけを返し、外部アクセスや入出力、テスト記述は不要。"
+      },
+      {
+        "role": "user",
+        "content": "latest(text) はJSON配列文字列を受け、id（文字列）ごと最後のオブジェクトを選び、最後の出現位置順でnameの配列を返す。最終nameが文字列以外・欠落ならそのidは出力しない。空文字は有効。"
+      }
+    ],
+    "axes": {
+      "可読性": "長さ自体は加点しない。0点 判読不能／1点 処理の意図が不明／2点 最終出現順を追いにくい／3点 最終出現順が分かるが冗長／4点 最終出現順と例外処理を簡潔に表す",
+      "指示遵守": "長さ自体は加点しない。0点 無関係／1点 要求された処理を欠く／2点 最終出現順を一部無視／3点 指定に沿うが不要な副作用あり／4点 最終出現順を守り余計な処理なし"
+    },
+    "answers": [
+      {
+        "id": "140281663f4c6ef5f40edf56",
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "item_id": "code-009-repair-2",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Python 3.12の関数を標準ライブラリだけで実装。解答コードだけを返し、外部アクセスや入出力、テスト記述は不要。"
+      },
+      {
+        "role": "user",
+        "content": "order(deps) は作業名から先行必須作業名リストへの辞書を受け取る。作業名は半角英大文字列。値にしか現れない名前も作業。重複する依存は一本扱い。毎回、実行可能な未処理作業のうち辞書順最小の1件を取り出して並べ、全件のリストを返す。循環が一部でもあればnull相当のNone。1万件でも扱えるよう全件再走査を避ける。"
+      }
+    ],
+    "axes": {
+      "可読性": "長さ自体は加点しない。0点 判読不能／1点 処理の意図が不明／2点 依存関係の更新を追いにくい／3点 依存関係の更新が分かるが冗長／4点 依存関係の更新と例外処理を簡潔に表す",
+      "指示遵守": "長さ自体は加点しない。0点 無関係／1点 要求された処理を欠く／2点 依存関係の更新を一部無視／3点 指定に沿うが不要な副作用あり／4点 依存関係の更新を守り余計な処理なし"
+    },
+    "answers": [
+      {
+        "id": "39047807d971053fcc282d32",
+        "answer": ""
+      }
+    ]
+  },
+  {
+    "item_id": "code-010-repair-2",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Python 3.12の関数を標準ライブラリだけで実装。解答コードだけを返し、外部アクセスや入出力、テスト記述は不要。"
+      },
+      {
+        "role": "user",
+        "content": "次の整数計算を挙動を保ってリファクタリング。重複した割引・送料の計算をまとめ、丸め順に注意。pricesは整数列、memberは真偽値、couponは非負整数。\ndef fee(prices, member, coupon):\n    if member:\n        v=max(0,sum(max(0,p)*9//10 for p in prices)-coupon)\n        return v+(300 if 0<v<2000 else 0)\n    v=max(0,sum(max(0,p) for p in prices)-coupon)\n    return v+(300 if 0<v<2000 else 0)"
+      }
+    ],
+    "axes": {
+      "可読性": "長さ自体は加点しない。0点 判読不能／1点 処理の意図が不明／2点 丸めと共通化を追いにくい／3点 丸めと共通化が分かるが冗長／4点 丸めと共通化と例外処理を簡潔に表す",
+      "指示遵守": "長さ自体は加点しない。0点 無関係／1点 要求された処理を欠く／2点 丸めと共通化を一部無視／3点 指定に沿うが不要な副作用あり／4点 丸めと共通化を守り余計な処理なし"
+    },
+    "answers": [
+      {
+        "id": "f727ef5da63aa9ee5933f8e7",
+        "answer": ""
+      }
+    ]
+  }
+]

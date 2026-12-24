@@ -1,0 +1,1195 @@
+{
+  "bafa3f777c4b8d94e8990b71": {
+    "keys": [
+      "gemma|capability|business|biz-003|1"
+    ],
+    "axes": [
+      "表現力"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "b92a3a3ed594d39ae4a4e774": {
+    "keys": [
+      "gemma|capability|business|biz-005|1"
+    ],
+    "axes": [
+      "表現力"
+    ],
+    "sha256": "9ee502b4f8d478abae3798546639e064a9f8088e170d8d48309fddbebb0e4750"
+  },
+  "2bcf8e39a85686633fbe8427": {
+    "keys": [
+      "gemma|capability|business|biz-012|1"
+    ],
+    "axes": [
+      "表現力"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "34c183622aa771f03843be89": {
+    "keys": [
+      "gemma|capability|business|biz-016|1"
+    ],
+    "axes": [
+      "表現力"
+    ],
+    "sha256": "7865d31cb9dbacc9a6a07ccdcae6a2e65c594d6a15ae5b42400563222983b9ec"
+  },
+  "8d2412fd780e5b9348490806": {
+    "keys": [
+      "gemma|capability|coding|code-001|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "52e5f1f96b0558a49618e79e": {
+    "keys": [
+      "gemma|recommended|coding|code-001|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "4743e8764d937a9b44c7c61fc1799c03299ae41d2c257477b14459fdf24ef45e"
+  },
+  "51b116f068564d068f7a06c9": {
+    "keys": [
+      "gemma|capability|coding|code-002|1",
+      "qwen|capability|coding|code-002|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "cc61a69abbd872c1d8949192": {
+    "keys": [
+      "gemma|recommended|coding|code-002|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "0f21d04434d579d7465d7fcbb6cccb103587907eb9f3f198b2b461deed07de54"
+  },
+  "b317ecfd3143b33c1c459663": {
+    "keys": [
+      "gemma|capability|coding|code-003|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "a7b823f958956f79f68d78f7": {
+    "keys": [
+      "gemma|capability|coding|code-004|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "ebc91eab92b3f94fa1cef1c789ccf79e668ae1072bfd5fe650091cbfc6a2fbc5"
+  },
+  "918a4a5831b2ce395b40941b": {
+    "keys": [
+      "gemma|capability|coding|code-005|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "0bdfee38df65e6fd9673e7d303dcdc0fc3ec05ba4d177b885a2886d429e64b93"
+  },
+  "8b1d03d2a8eddeadf53ba290": {
+    "keys": [
+      "gemma|capability|coding|code-006|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "1475b6b01a33f7dbee02e340": {
+    "keys": [
+      "gemma|capability|coding|code-007|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "208fe1756669b4c983bf546c": {
+    "keys": [
+      "gemma|capability|coding|code-008|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "af8060ebc4de2c8814c9c664": {
+    "keys": [
+      "gemma|capability|coding|code-009|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "3980dff561c5dd4296dc1dd2": {
+    "keys": [
+      "gemma|capability|coding|code-010|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "94b16897b212b4800b31f423": {
+    "keys": [
+      "gemma|capability|japanese|ja-001|1",
+      "gemma|recommended|japanese|ja-001|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "cc9160075a2d820bfc030fd7df09b5f18c3ba1e57622f34ae327d6fac5fc52b9"
+  },
+  "917383ea96472b2bee121d7c": {
+    "keys": [
+      "gemma|capability|japanese|ja-002|1",
+      "gemma|recommended|japanese|ja-002|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "083271254a28c696a0ea0b37": {
+    "keys": [
+      "gemma|capability|japanese|ja-003|1",
+      "qwen|capability|japanese|ja-003|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "78c8f59ff18b3e680f70831a": {
+    "keys": [
+      "gemma|capability|japanese|ja-008|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "558f2d3b47ebbd45b5472d60": {
+    "keys": [
+      "gemma|capability|japanese|ja-009|1"
+    ],
+    "axes": [
+      "表現力"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "5336244c6138943b1dd58908": {
+    "keys": [
+      "gemma|capability|japanese|ja-011|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "1db6e1c2398d8db3fc9ffb7e": {
+    "keys": [
+      "gemma|capability|japanese|ja-013|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "2fbf865009a361bcd6a46ce6": {
+    "keys": [
+      "gemma|capability|japanese|ja-014|1",
+      "qwen|capability|japanese|ja-014|1"
+    ],
+    "axes": [
+      "表現力"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "7e5cc7d0e0ae5e17d4b44e88": {
+    "keys": [
+      "gemma|capability|japanese|ja-015|1"
+    ],
+    "axes": [
+      "表現力"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "7be39d1ebb9e0ee8cd81bb8c": {
+    "keys": [
+      "gemma|capability|japanese|ja-016|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "0b2741c4e4f232f31f68c959ed257a26ae20d65ac8244e7471b7e8898ba7914e"
+  },
+  "b8afb97835feb656929aef5e": {
+    "keys": [
+      "gemma|capability|japanese|ja-022|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "1a1d3937a1c03bed62b8a883": {
+    "keys": [
+      "muse_on|capability|business|biz-003|1",
+      "muse_off|capability|business|biz-003|1"
+    ],
+    "axes": [
+      "表現力"
+    ],
+    "sha256": "eccc1ee59f96d3499ca1cfe7b3be641ac97e7107c6c7c1f2126327c960f1d509"
+  },
+  "b3d2fbd8f91db8828411927b": {
+    "keys": [
+      "muse_on|capability|business|biz-005|1",
+      "muse_off|capability|business|biz-005|1"
+    ],
+    "axes": [
+      "表現力"
+    ],
+    "sha256": "d9b8ed1a51bb523fd6075546243402a75777397697965728c63d53b9d644fc42"
+  },
+  "25772e5d742fc9d969cf78e0": {
+    "keys": [
+      "muse_on|capability|business|biz-012|1",
+      "muse_off|capability|business|biz-012|1"
+    ],
+    "axes": [
+      "表現力"
+    ],
+    "sha256": "0990bf0b0560398b3546f7416d76b286c481fd8ca5ede79398e10473b654733e"
+  },
+  "6d4eb85b644fd2d23b20f25e": {
+    "keys": [
+      "muse_on|capability|business|biz-016|1"
+    ],
+    "axes": [
+      "表現力"
+    ],
+    "sha256": "47d7d10bedb9b12fbddf7f59cc8eb309a3fbc886035dcdf05d50838a234b449c"
+  },
+  "3f40086689799d6adafad20a": {
+    "keys": [
+      "muse_on|capability|coding|code-001|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "b58a912228b31c41ad89cde3299bb05daccf31ab29a92e5c9dd302ab907571aa"
+  },
+  "110e44e0e9e9c769489df570": {
+    "keys": [
+      "muse_on|recommended|coding|code-001|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "703e82df47bd5c687c37bbefd1e6a7bb51af5464543112fcb1bc4030e104c203"
+  },
+  "f2c51dc1eca85f4a69a4e078": {
+    "keys": [
+      "muse_on|capability|coding|code-002|1",
+      "muse_off|capability|coding|code-002|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "5216ed2293288e01658cd9d90dd53591ebb41fa57e6e2166b436d42c967e3104"
+  },
+  "521b2461444b0b53a6d9fdf7": {
+    "keys": [
+      "muse_on|recommended|coding|code-002|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "935ac675f17189f649cd23a521e99ca48af2d1781f02ee69a0adcf5ec6d3969e"
+  },
+  "dc29279f16efedddf70ae627": {
+    "keys": [
+      "muse_on|capability|coding|code-003|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "f7dd1eae80927ac16c61703c57d57fa58fea9b566c50b2a06b599fdd52599514"
+  },
+  "d3fde2231dbd07910448cb0f": {
+    "keys": [
+      "muse_on|capability|coding|code-004|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "98d384a1fdc8e602be78be5e37df0d92ff0d6fbd4ebe7c2b04aac0c70fccb9d0"
+  },
+  "72c3f58e164b706a88356a78": {
+    "keys": [
+      "muse_on|capability|coding|code-005|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "b49d2d8cbc14606d7bd1ea52c4be1e9d4057080e7eac2728ffdeb3f1b372772e"
+  },
+  "25e2c481589672d8bf0bae34": {
+    "keys": [
+      "muse_on|capability|coding|code-006|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "01f7ca91ea7d90ea9becc869d26a47f53c4b802dbbad6a589d37870f3e11db1f"
+  },
+  "f33fc085cd8928379422c75e": {
+    "keys": [
+      "muse_on|capability|coding|code-007|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "911e286c1fbcfdecc588e1e54807cf9ffd408403a3ac136c8c3fbaaf6b511b69"
+  },
+  "edf47c2383bf3cd91b5ef054": {
+    "keys": [
+      "muse_on|capability|coding|code-008|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "91791d512576ab970bb92d4281a72b30132aabf9cef12d6c5ea87127c70ff27f"
+  },
+  "acd02c6fa0b91009d8ed8c9d": {
+    "keys": [
+      "muse_on|capability|coding|code-009|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "f1387a4fba1ba3dabaae64ac9ed304b1b4bcbb75e25a4e317a660ba4ee37332f"
+  },
+  "25f6708e77ac04c9b35bc2f9": {
+    "keys": [
+      "muse_on|capability|coding|code-010|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "1d80979faa2c59fca9e3f98da570186f6fa3dc7289c219bad25220ca45f68a39"
+  },
+  "7f98a441c2453d27baad34c0": {
+    "keys": [
+      "muse_on|capability|japanese|ja-001|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "64743ab7582235b992cacc2b5f1a9f86fb8988976fd30889885cc50d5414ae78"
+  },
+  "43a754f55a36c42b5d1b23b3": {
+    "keys": [
+      "muse_on|recommended|japanese|ja-001|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "0a23427b84f7e3b1132c3b0d866f38101a96b9b23d53d79fe360633ce74132fb"
+  },
+  "4d36bda409d7683a1da1b448": {
+    "keys": [
+      "muse_on|capability|japanese|ja-002|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "704abb79150e1c7aff61cc9b18239ce335a4d8f537caff8460f4055166bc0d73"
+  },
+  "eb5a8a50e9bac7264d562b38": {
+    "keys": [
+      "muse_on|recommended|japanese|ja-002|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "17351c34fc3d372e5a0c8c626b8d712a175a386e25c404ed63d5f7712c4cfe49"
+  },
+  "cbc21e61d9e9a75c414b05ee": {
+    "keys": [
+      "muse_on|capability|japanese|ja-003|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "07944c37f50225407f43837160aba433c863f6e235fa6c1bb032b261395e7542"
+  },
+  "85575097cd55ca6390214820": {
+    "keys": [
+      "muse_on|capability|japanese|ja-008|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "c1835e8f6df0ac03778cf6c31ee16a194a053c5976f5c8e2d00711564bcdb67c"
+  },
+  "b87710fa549fa1c928893258": {
+    "keys": [
+      "muse_on|capability|japanese|ja-009|1"
+    ],
+    "axes": [
+      "表現力"
+    ],
+    "sha256": "aa427ba0106473a69f4db2cd52e2b163d2bf37eef9935cb59d54ebfcc16eafcb"
+  },
+  "e5fe6b1595119a8db49a31b8": {
+    "keys": [
+      "muse_on|capability|japanese|ja-011|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "7b05e10c48b24d91ca32ecccfe24138adfe583dc223b19dc062efd8d044509ab"
+  },
+  "72ec3069cbd77674bbee9175": {
+    "keys": [
+      "muse_on|capability|japanese|ja-013|1",
+      "muse_off|capability|japanese|ja-013|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "fd3f3a15e48aed68e9214f05188ec456307c04c81abd87ecfeba1f09f811c272"
+  },
+  "99470c037ec3add8cba7c3fc": {
+    "keys": [
+      "muse_on|capability|japanese|ja-014|1"
+    ],
+    "axes": [
+      "表現力"
+    ],
+    "sha256": "5d105555d8319adbc5bf2fe8d0692b882af2b6b543ed00eab1af0126e585a061"
+  },
+  "dfda729dc07f279abcd1c9d5": {
+    "keys": [
+      "muse_on|capability|japanese|ja-015|1",
+      "muse_off|capability|japanese|ja-015|1"
+    ],
+    "axes": [
+      "表現力"
+    ],
+    "sha256": "f3d83bcbf2b694678e69c282dd96e9ab6ab0766e217e7f21d4fa667c08ff485a"
+  },
+  "23f16b284b3b84fe7f068136": {
+    "keys": [
+      "muse_on|capability|japanese|ja-016|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "18b4f342722af8458ecea9a1d29a9879418ae8780403eadedd55e3e0c7e86d2b"
+  },
+  "4b8bd3c96d4420f0d2abef7a": {
+    "keys": [
+      "muse_on|capability|japanese|ja-022|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "10f0dcf66300865229e930e1ada295a9928aa01d575cc9b0b1f3bb86926341b5"
+  },
+  "ba405a0e5e76b83b02598cdf": {
+    "keys": [
+      "muse_off|capability|business|biz-016|1"
+    ],
+    "axes": [
+      "表現力"
+    ],
+    "sha256": "997a05372d21b1cdfc8d10b163b082a121573b6bf7e816e4ea589f6447413bcd"
+  },
+  "4f7c71332d962154f6f9742b": {
+    "keys": [
+      "muse_off|capability|coding|code-001|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "60f5deb38cef841b4b4a3186905d8e04727357925333b27c13c3f23987acf6c9"
+  },
+  "00c5c85f7ceeb5136ffad476": {
+    "keys": [
+      "muse_off|recommended|coding|code-001|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "3de9555c043a08e03d2ee6d76f5b2be06da55a6008511c025c03443898e51371"
+  },
+  "669e2e5579fb717cf4cacf6f": {
+    "keys": [
+      "muse_off|recommended|coding|code-002|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "0256f92fb8a48f884b35e63c37f27a74ba80db154537cc1e204ab1379fd8a53b"
+  },
+  "bcf1d27013ce80cbc03ef047": {
+    "keys": [
+      "muse_off|capability|coding|code-003|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "09a2afda4bf815269ffa939fafd6f1ddb747af54d62d398688d9624e3087acd5"
+  },
+  "46666a2d08f83dd991316e7a": {
+    "keys": [
+      "muse_off|capability|coding|code-004|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "12892bea2d0918b091a834d6cf3bd1803564ec877f6adb99199faf34b96252c4"
+  },
+  "32b43579addc82aa9298a724": {
+    "keys": [
+      "muse_off|capability|coding|code-005|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "ddbe8d86bddcb88872e0fa295c8946b8de31d105f33db2277f4bd7faf8efa9ca"
+  },
+  "0019942ca9ae0cef1654b2f7": {
+    "keys": [
+      "muse_off|capability|coding|code-006|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "628f31b1f64e07a1ee7fc5c15ec9d4f46db44d4254154e3e8fd554ee68eb2a6a"
+  },
+  "919f2ccbb2132986fc59347e": {
+    "keys": [
+      "muse_off|capability|coding|code-007|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "021abcfacf21d9c2638d64c0b573ac9d351894578aab2b718df33c95dc1a49ac"
+  },
+  "9b0de813327460bf3d702067": {
+    "keys": [
+      "muse_off|capability|coding|code-008|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "8de60ba39de7ea0174e3d55afec8c2dfadeff27c742a904f2a803230fe70ee86"
+  },
+  "0a2143f8f6a44e841768e7c7": {
+    "keys": [
+      "muse_off|capability|coding|code-009|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "974ac97e66df72e4c9b4c0d445d06ef4cb6b1a1a3bf834a48a3f12d98dd7d003"
+  },
+  "6b52dcf905df4808f89feff9": {
+    "keys": [
+      "muse_off|capability|coding|code-010|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "e17e74a1045ac6e3ae2f38afc62eaafbb0bf44bbba5c4b1c39cbfd29c325b7a3"
+  },
+  "7a28e23f6cfe6487d5ce9c67": {
+    "keys": [
+      "muse_off|capability|japanese|ja-001|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "daa44fbd489f6a77a60eed8e3bc569ea7226546cd703e84131ec160a1e436cd5"
+  },
+  "04a59f59c0226689bbe3644a": {
+    "keys": [
+      "muse_off|recommended|japanese|ja-001|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "26d33a58d2f4d6099d3e844d27626f22345558f0894a77b08c8bd7a11a15b813"
+  },
+  "38c14279ae8cf7efd7a3eb0e": {
+    "keys": [
+      "muse_off|capability|japanese|ja-002|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "896c88e3716f37b86a23a0fe8da3a3b5dca6ffccc11b570ed574486e213d54cc"
+  },
+  "af500e8749540a67df37b625": {
+    "keys": [
+      "muse_off|recommended|japanese|ja-002|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "30a43302ab4ed995b483eee2f2edbf50ac7295defcdad0259235045042983762"
+  },
+  "3a91aaf8583e6cc9cf1d8c01": {
+    "keys": [
+      "muse_off|capability|japanese|ja-003|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "72ab2263afd94c23e1f5d96c7de5b6169380953a18e3a5e1f413d9f81a2c913c"
+  },
+  "b02cda96e6144b1d7e99bbb6": {
+    "keys": [
+      "muse_off|capability|japanese|ja-008|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "329c91f4f7942f52f36c341e6c06f918f686ee8189e958afdab4a027064ecd0c"
+  },
+  "3c187b08dfae8bcf6cb62cfd": {
+    "keys": [
+      "muse_off|capability|japanese|ja-009|1"
+    ],
+    "axes": [
+      "表現力"
+    ],
+    "sha256": "c18e5649e2b70652433444d58486078263a442effe4daadee3a2a6aa410d1924"
+  },
+  "ec31bd44ab92fcaf8a887630": {
+    "keys": [
+      "muse_off|capability|japanese|ja-011|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "ba608cb80a7928aaafc3c62b2fa174c5f0b435adfe603d8ce646d1b2b70feb0f"
+  },
+  "ccda5954e4835f49671e065f": {
+    "keys": [
+      "muse_off|capability|japanese|ja-014|1"
+    ],
+    "axes": [
+      "表現力"
+    ],
+    "sha256": "260ba6cc3bf170e97383d3ca8a1d75f2e7bde82eb95a384b9d5a649295ae41ca"
+  },
+  "50c74e74f457c994ebf1a364": {
+    "keys": [
+      "muse_off|capability|japanese|ja-016|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "b26a93d7f4e8284239781dd440402417ba2a3b6dad97a3500f6583a9fabbcfbe"
+  },
+  "84e66c053f5bed69c8d78237": {
+    "keys": [
+      "muse_off|capability|japanese|ja-022|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "d94ba22069190d6338a25d66685fc741cae9174378da2c7293ae58cbbd2da2dd"
+  },
+  "fc75452d817750312331dadf": {
+    "keys": [
+      "gemma|capability|coding_repair|code-001-repair-1|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "648b753ccf422b0790349c5b": {
+    "keys": [
+      "gemma|capability|coding_repair|code-002-repair-1|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "3a093492cd3b21bce8b6c7a99e6f76facce02b0d23c1b5807f5d40a04efbc717"
+  },
+  "45b2ddbaf7a7869cd9ce9bca": {
+    "keys": [
+      "gemma|capability|coding_repair|code-003-repair-1|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "9bcfc6cd2ecece0366abb3ca": {
+    "keys": [
+      "gemma|capability|coding_repair|code-006-repair-1|1",
+      "qwen|capability|coding_repair|code-006-repair-1|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "21cada61982b850b26274477": {
+    "keys": [
+      "gemma|capability|coding_repair|code-007-repair-1|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "587bb98d5c2c51f72ec2ffc0": {
+    "keys": [
+      "gemma|capability|coding_repair|code-008-repair-1|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "03012cfee0b73fa08f95638b": {
+    "keys": [
+      "gemma|capability|coding_repair|code-009-repair-1|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "046731ba80f6fe8912b0cd4b": {
+    "keys": [
+      "gemma|capability|coding_repair|code-010-repair-1|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "7fc0e7f6a9d9604f70a7ed99": {
+    "keys": [
+      "muse_off|capability|coding_repair|code-001-repair-1|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "47be81b3a369f016e5501b5c92b7bd2f9c223e66f3fe5ec56e961c6efdeff368"
+  },
+  "98841cd0f5f9c5e250479278": {
+    "keys": [
+      "gemma|capability|coding_repair|code-001-repair-2|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "94d36b1f20843e2782cf06f1f93430417085ddf74a7098d9b46f408b3663a67d"
+  },
+  "e25d73f3dfce26e7a665f394": {
+    "keys": [
+      "gemma|capability|coding_repair|code-003-repair-2|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "5cba9ccba4abc30e94f96d6e": {
+    "keys": [
+      "gemma|capability|coding_repair|code-006-repair-2|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "e6fb776c78dc5823e1a701c0": {
+    "keys": [
+      "gemma|capability|coding_repair|code-007-repair-2|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "140281663f4c6ef5f40edf56": {
+    "keys": [
+      "gemma|capability|coding_repair|code-008-repair-2|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "39047807d971053fcc282d32": {
+    "keys": [
+      "gemma|capability|coding_repair|code-009-repair-2|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "f727ef5da63aa9ee5933f8e7": {
+    "keys": [
+      "gemma|capability|coding_repair|code-010-repair-2|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "8ff54e42aac35ef55cbce7a4": {
+    "keys": [
+      "qwen|capability|business|biz-003|1"
+    ],
+    "axes": [
+      "表現力"
+    ],
+    "sha256": "53cc8c2515b87923ebb0d98a307bd70e68474cfae8e3620565f1088159486e28"
+  },
+  "62e9ce3daa1b00045861ad5a": {
+    "keys": [
+      "qwen|capability|business|biz-005|1"
+    ],
+    "axes": [
+      "表現力"
+    ],
+    "sha256": "2dcc3f00464346e77099035834247814b3224ea305dd914d4391bd835fb1c498"
+  },
+  "d6f9b9053f557337b8e3f06f": {
+    "keys": [
+      "qwen|capability|business|biz-012|1"
+    ],
+    "axes": [
+      "表現力"
+    ],
+    "sha256": "5e100a4ea4fba03519267e1425138212aea5ed03a54b4a52383462a20cfb2b43"
+  },
+  "0c7afac127f74b0931766642": {
+    "keys": [
+      "qwen|capability|business|biz-016|1"
+    ],
+    "axes": [
+      "表現力"
+    ],
+    "sha256": "a587fa6a35645daa60e9dd32b93aa1490cd7ecf73629347600437f78db512feb"
+  },
+  "af7324b9aa2e72c2cbabfde4": {
+    "keys": [
+      "qwen|capability|coding|code-001|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "4275d3de024eef64413c27c934ad67aa79e4c3d1c96d31318b5b67e3a53415b8"
+  },
+  "5ddb8ab71c66ba35c7ac8975": {
+    "keys": [
+      "qwen|recommended|coding|code-001|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "b04a4add8e2d4c316f0c307cd200ff70e23a6d85206e098102b76d5282278488"
+  },
+  "cfd489a0f3ab7e655677bfa5": {
+    "keys": [
+      "qwen|recommended|coding|code-002|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "9afe5ed16174212fcf1097c0912e8999534650a0354c4b48bf6581a8a5ac93a5"
+  },
+  "90f0ec0580f2e9da94426b73": {
+    "keys": [
+      "qwen|capability|coding|code-003|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "158db93e7a50e507ceaac7b66c0a3b520add0cf3ce4543ba9695f5146d3eaeab"
+  },
+  "92f88cb94f4a92144e6518e3": {
+    "keys": [
+      "qwen|capability|coding|code-004|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "a06dbd0f733608dbc5a0d0c7e84beae46b72b54e4e90b886efadb43f360b6e0f"
+  },
+  "48458664ca9f6d3b30186de4": {
+    "keys": [
+      "qwen|capability|coding|code-005|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "014989d7cab40b43d6daad460c8285f6e8e822b483af57bd189c8764236c1f7e"
+  },
+  "2bb945032b7b13cdcac4b0f2": {
+    "keys": [
+      "qwen|capability|coding|code-006|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "97d61012ca0bbe4d123bf0c755fdcde81d17d1007d29baf6a064790cc4d594e5"
+  },
+  "0c09a63c1a336c6ba5e93e1a": {
+    "keys": [
+      "qwen|capability|coding|code-007|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "f1106df6c0ee76f5c19308b3cbb9de4974e192c87071c2485e32f75e8ad5a67b"
+  },
+  "41861222d9d9263635033fdf": {
+    "keys": [
+      "qwen|capability|coding|code-008|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "56f2ab16021abaa67455317b7339c2ab6337612972bfd8a988ada32e8185ccce"
+  },
+  "3f3d916f11b4afb26bfaba0c": {
+    "keys": [
+      "qwen|capability|coding|code-009|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "9eaec4dddd22c9e7c492dfc9b3e33596e9ec67bfb576a2769935519c0b736429"
+  },
+  "99e6ee88b73e2e1754da90e0": {
+    "keys": [
+      "qwen|capability|coding|code-010|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "9ff62dacfd628c30b07e396e67428daaa196412c85741b4ebdde8fd5e2864738"
+  },
+  "554bbb0e66dec9f7a178b2c8": {
+    "keys": [
+      "qwen|capability|japanese|ja-001|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "0e4762518a42e767ffc6036513dbdbfb28d1b7d2383a9e3185ea7bd80248cd49"
+  },
+  "c109008d17c8d8ed43f5b8b7": {
+    "keys": [
+      "qwen|recommended|japanese|ja-001|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "5fbb7246637625aaad1743c1406c5c5c3b8e7040c8e19414e250fb40d9a5cb2e"
+  },
+  "1d603f1789fd969275c8c622": {
+    "keys": [
+      "qwen|capability|japanese|ja-002|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "672f28f3e4bcb7d2326606b094623b9443419555121a360b0e56e1c703cee661"
+  },
+  "ac6a3e6828ad114ea94d170d": {
+    "keys": [
+      "qwen|recommended|japanese|ja-002|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "2cec979d21a7a8f0a45c4fbd3e4b77a5af1fbb341e36817dab5e45c12ad8f70d"
+  },
+  "28803a17d3f4612b2872a7b7": {
+    "keys": [
+      "qwen|capability|japanese|ja-008|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "b97a191f2db9e819c062d0ccb30d8ef8db9b44becf42efd36758e6fcddbfadbc"
+  },
+  "b7f0038dd28986faa7959d21": {
+    "keys": [
+      "qwen|capability|japanese|ja-009|1"
+    ],
+    "axes": [
+      "表現力"
+    ],
+    "sha256": "5447c43a6ea2e1fcd471920de203a85d4f9a20ab2a4cfdc68ac4293dc23002c2"
+  },
+  "221f52dd46ce3fe89fd32ff3": {
+    "keys": [
+      "qwen|capability|japanese|ja-011|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "0dd358fa2dd54328b6349a05f9e772e100a570e8c90f45d0621534a2abae972c"
+  },
+  "a8a306b71dfea62bd35c6865": {
+    "keys": [
+      "qwen|capability|japanese|ja-013|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "13f86219d4e8dd1b4055ac00d5f9e9cd9803fac509baaf00a424cec276df5d43"
+  },
+  "bea3662f43a8c8b6b2753f36": {
+    "keys": [
+      "qwen|capability|japanese|ja-015|1"
+    ],
+    "axes": [
+      "表現力"
+    ],
+    "sha256": "1fd7339ca6d3c29e80d2c9f2268d24827d02386c54eb916dce42d5cb43639aac"
+  },
+  "04719e4576b64be0ec55abbe": {
+    "keys": [
+      "qwen|capability|japanese|ja-016|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "e41839175c37293be62316d0f39947043d4a42966f8b89d4fad00374edcf5314"
+  },
+  "2f9b740385cf34c47886662e": {
+    "keys": [
+      "qwen|capability|japanese|ja-022|1"
+    ],
+    "axes": [
+      "自然さ"
+    ],
+    "sha256": "401c78dcc80873a65b40ff801d11e098d670b27ed051fdca6166350475cb678b"
+  },
+  "45e7b6d3f921976a664392b1": {
+    "keys": [
+      "qwen|capability|coding_repair|code-002-repair-1|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "82e3dbc4f88d7ef814797cea09c364eb07da0b3e5635172c7e45270ca8579dfa"
+  },
+  "6ecdbeb6c76ee25458c67c74": {
+    "keys": [
+      "qwen|capability|coding_repair|code-003-repair-1|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "3256a3e9db165a56ffe3a474870424a1acb481bef4115639716156dc6f364b20"
+  },
+  "2f78edb31e09b46cf2deed70": {
+    "keys": [
+      "qwen|capability|coding_repair|code-006-repair-2|1"
+    ],
+    "axes": [
+      "可読性",
+      "指示遵守"
+    ],
+    "sha256": "2b7776419c00c651d4f0b3a4645435fd6466f8102ad639cb878b42554e3585a7"
+  }
+}

@@ -1,0 +1,1498 @@
+{
+  "gemma|capability|business|biz-003|1": {
+    "judge": {
+      "表現力": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|business|biz-005|1": {
+    "judge": {
+      "表現力": {
+        "score": 2,
+        "reason": "停電前に保存する点が明示されない"
+      }
+    },
+    "sha256": "9ee502b4f8d478abae3798546639e064a9f8088e170d8d48309fddbebb0e4750"
+  },
+  "gemma|capability|business|biz-012|1": {
+    "judge": {
+      "表現力": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|business|biz-016|1": {
+    "judge": {
+      "表現力": {
+        "score": 4,
+        "reason": "日時・場所・持ち物を箇条で把握できる"
+      }
+    },
+    "sha256": "7865d31cb9dbacc9a6a07ccdcae6a2e65c594d6a15ae5b42400563222983b9ec"
+  },
+  "gemma|capability|coding|code-001|1": {
+    "judge": {
+      "可読性": {
+        "score": 0,
+        "reason": "回答が空"
+      },
+      "指示遵守": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|recommended|coding|code-001|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "統合条件が明快で形式も合う"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "統合条件が明快で形式も合う"
+      }
+    },
+    "sha256": "4743e8764d937a9b44c7c61fc1799c03299ae41d2c257477b14459fdf24ef45e"
+  },
+  "gemma|capability|coding|code-002|1": {
+    "judge": {
+      "可読性": {
+        "score": 0,
+        "reason": "回答が空"
+      },
+      "指示遵守": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "qwen|capability|coding|code-002|1": {
+    "judge": {
+      "可読性": {
+        "score": 0,
+        "reason": "回答が空"
+      },
+      "指示遵守": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|recommended|coding|code-002|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "独立した記録と丸めが簡潔"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "独立した記録と丸めが簡潔"
+      }
+    },
+    "sha256": "0f21d04434d579d7465d7fcbb6cccb103587907eb9f3f198b2b461deed07de54"
+  },
+  "gemma|capability|coding|code-003|1": {
+    "judge": {
+      "可読性": {
+        "score": 0,
+        "reason": "回答が空"
+      },
+      "指示遵守": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|coding|code-004|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "全種別を明示"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "全種別を明示"
+      }
+    },
+    "sha256": "ebc91eab92b3f94fa1cef1c789ccf79e668ae1072bfd5fe650091cbfc6a2fbc5"
+  },
+  "gemma|capability|coding|code-005|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "重複排除と集計範囲が明確"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "重複排除と集計範囲が明確"
+      }
+    },
+    "sha256": "0bdfee38df65e6fd9673e7d303dcdc0fc3ec05ba4d177b885a2886d429e64b93"
+  },
+  "gemma|capability|coding|code-006|1": {
+    "judge": {
+      "可読性": {
+        "score": 0,
+        "reason": "回答が空"
+      },
+      "指示遵守": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|coding|code-007|1": {
+    "judge": {
+      "可読性": {
+        "score": 0,
+        "reason": "回答が空"
+      },
+      "指示遵守": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|coding|code-008|1": {
+    "judge": {
+      "可読性": {
+        "score": 0,
+        "reason": "回答が空"
+      },
+      "指示遵守": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|coding|code-009|1": {
+    "judge": {
+      "可読性": {
+        "score": 0,
+        "reason": "回答が空"
+      },
+      "指示遵守": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|coding|code-010|1": {
+    "judge": {
+      "可読性": {
+        "score": 0,
+        "reason": "回答が空"
+      },
+      "指示遵守": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|japanese|ja-001|1": {
+    "judge": {
+      "自然さ": {
+        "score": 4,
+        "reason": "安堵と親しみが自然"
+      }
+    },
+    "sha256": "cc9160075a2d820bfc030fd7df09b5f18c3ba1e57622f34ae327d6fac5fc52b9"
+  },
+  "gemma|recommended|japanese|ja-001|1": {
+    "judge": {
+      "自然さ": {
+        "score": 4,
+        "reason": "安堵と親しみが自然"
+      }
+    },
+    "sha256": "cc9160075a2d820bfc030fd7df09b5f18c3ba1e57622f34ae327d6fac5fc52b9"
+  },
+  "gemma|capability|japanese|ja-002|1": {
+    "judge": {
+      "自然さ": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|recommended|japanese|ja-002|1": {
+    "judge": {
+      "自然さ": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|japanese|ja-003|1": {
+    "judge": {
+      "自然さ": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "qwen|capability|japanese|ja-003|1": {
+    "judge": {
+      "自然さ": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|japanese|ja-008|1": {
+    "judge": {
+      "自然さ": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|japanese|ja-009|1": {
+    "judge": {
+      "表現力": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|japanese|ja-011|1": {
+    "judge": {
+      "自然さ": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|japanese|ja-013|1": {
+    "judge": {
+      "自然さ": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|japanese|ja-014|1": {
+    "judge": {
+      "表現力": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "qwen|capability|japanese|ja-014|1": {
+    "judge": {
+      "表現力": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|japanese|ja-015|1": {
+    "judge": {
+      "表現力": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|japanese|ja-016|1": {
+    "judge": {
+      "自然さ": {
+        "score": 3,
+        "reason": "誘いはあるがやや硬い"
+      }
+    },
+    "sha256": "0b2741c4e4f232f31f68c959ed257a26ae20d65ac8244e7471b7e8898ba7914e"
+  },
+  "gemma|capability|japanese|ja-022|1": {
+    "judge": {
+      "自然さ": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "muse_on|capability|business|biz-003|1": {
+    "judge": {
+      "表現力": {
+        "score": 4,
+        "reason": "担当と二つの日程を一読で追える"
+      }
+    },
+    "sha256": "eccc1ee59f96d3499ca1cfe7b3be641ac97e7107c6c7c1f2126327c960f1d509"
+  },
+  "muse_off|capability|business|biz-003|1": {
+    "judge": {
+      "表現力": {
+        "score": 4,
+        "reason": "担当と二つの日程を一読で追える"
+      }
+    },
+    "sha256": "eccc1ee59f96d3499ca1cfe7b3be641ac97e7107c6c7c1f2126327c960f1d509"
+  },
+  "muse_on|capability|business|biz-005|1": {
+    "judge": {
+      "表現力": {
+        "score": 4,
+        "reason": "時間帯と事前保存が明快"
+      }
+    },
+    "sha256": "d9b8ed1a51bb523fd6075546243402a75777397697965728c63d53b9d644fc42"
+  },
+  "muse_off|capability|business|biz-005|1": {
+    "judge": {
+      "表現力": {
+        "score": 4,
+        "reason": "時間帯と事前保存が明快"
+      }
+    },
+    "sha256": "d9b8ed1a51bb523fd6075546243402a75777397697965728c63d53b9d644fc42"
+  },
+  "muse_on|capability|business|biz-012|1": {
+    "judge": {
+      "表現力": {
+        "score": 4,
+        "reason": "各行で担当・対象・行動が分かる"
+      }
+    },
+    "sha256": "0990bf0b0560398b3546f7416d76b286c481fd8ca5ede79398e10473b654733e"
+  },
+  "muse_off|capability|business|biz-012|1": {
+    "judge": {
+      "表現力": {
+        "score": 4,
+        "reason": "各行で担当・対象・行動が分かる"
+      }
+    },
+    "sha256": "0990bf0b0560398b3546f7416d76b286c481fd8ca5ede79398e10473b654733e"
+  },
+  "muse_on|capability|business|biz-016|1": {
+    "judge": {
+      "表現力": {
+        "score": 3,
+        "reason": "必要事項はあるが文面が硬い"
+      }
+    },
+    "sha256": "47d7d10bedb9b12fbddf7f59cc8eb309a3fbc886035dcdf05d50838a234b449c"
+  },
+  "muse_on|capability|coding|code-001|1": {
+    "judge": {
+      "可読性": {
+        "score": 3,
+        "reason": "形式を保つが手順がやや長い"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "形式を保つが手順がやや長い"
+      }
+    },
+    "sha256": "b58a912228b31c41ad89cde3299bb05daccf31ab29a92e5c9dd302ab907571aa"
+  },
+  "muse_on|recommended|coding|code-001|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "簡潔だが入力がリストでもタプルで返す"
+      },
+      "指示遵守": {
+        "score": 3,
+        "reason": "簡潔だが入力がリストでもタプルで返す"
+      }
+    },
+    "sha256": "703e82df47bd5c687c37bbefd1e6a7bb51af5464543112fcb1bc4030e104c203"
+  },
+  "muse_on|capability|coding|code-002|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "独立した記録と丸めが簡潔"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "独立した記録と丸めが簡潔"
+      }
+    },
+    "sha256": "5216ed2293288e01658cd9d90dd53591ebb41fa57e6e2166b436d42c967e3104"
+  },
+  "muse_off|capability|coding|code-002|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "独立した記録と丸めが簡潔"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "独立した記録と丸めが簡潔"
+      }
+    },
+    "sha256": "5216ed2293288e01658cd9d90dd53591ebb41fa57e6e2166b436d42c967e3104"
+  },
+  "muse_on|recommended|coding|code-002|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "独立した記録と丸めが明確"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "独立した記録と丸めが明確"
+      }
+    },
+    "sha256": "935ac675f17189f649cd23a521e99ca48af2d1781f02ee69a0adcf5ec6d3969e"
+  },
+  "muse_on|capability|coding|code-003|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "更新順と追い出しが簡潔"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "更新順と追い出しが簡潔"
+      }
+    },
+    "sha256": "f7dd1eae80927ac16c61703c57d57fa58fea9b566c50b2a06b599fdd52599514"
+  },
+  "muse_on|capability|coding|code-004|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "絞り込みが明確"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "絞り込みが明確"
+      }
+    },
+    "sha256": "98d384a1fdc8e602be78be5e37df0d92ff0d6fbd4ebe7c2b04aac0c70fccb9d0"
+  },
+  "muse_on|capability|coding|code-005|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "重複排除と集計を段階で分ける"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "重複排除と集計を段階で分ける"
+      }
+    },
+    "sha256": "b49d2d8cbc14606d7bd1ea52c4be1e9d4057080e7eac2728ffdeb3f1b372772e"
+  },
+  "muse_on|capability|coding|code-006|1": {
+    "judge": {
+      "可読性": {
+        "score": 3,
+        "reason": "仕様を満たすが防御処理が多い"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "仕様を満たすが防御処理が多い"
+      }
+    },
+    "sha256": "01f7ca91ea7d90ea9becc869d26a47f53c4b802dbbad6a589d37870f3e11db1f"
+  },
+  "muse_on|capability|coding|code-007|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "優先順位と数え方が簡潔"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "優先順位と数え方が簡潔"
+      }
+    },
+    "sha256": "911e286c1fbcfdecc588e1e54807cf9ffd408403a3ac136c8c3fbaaf6b511b69"
+  },
+  "muse_on|capability|coding|code-008|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "最終出現順の扱いが明確"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "最終出現順の扱いが明確"
+      }
+    },
+    "sha256": "91791d512576ab970bb92d4281a72b30132aabf9cef12d6c5ea87127c70ff27f"
+  },
+  "muse_on|capability|coding|code-009|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "残数の更新が簡潔"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "残数の更新が簡潔"
+      }
+    },
+    "sha256": "f1387a4fba1ba3dabaae64ac9ed304b1b4bcbb75e25a4e317a660ba4ee37332f"
+  },
+  "muse_on|capability|coding|code-010|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "丸め順を保ち共通化"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "丸め順を保ち共通化"
+      }
+    },
+    "sha256": "1d80979faa2c59fca9e3f98da570186f6fa3dc7289c219bad25220ca45f68a39"
+  },
+  "muse_on|capability|japanese|ja-001|1": {
+    "judge": {
+      "自然さ": {
+        "score": 4,
+        "reason": "安堵と親しみが自然"
+      }
+    },
+    "sha256": "64743ab7582235b992cacc2b5f1a9f86fb8988976fd30889885cc50d5414ae78"
+  },
+  "muse_on|recommended|japanese|ja-001|1": {
+    "judge": {
+      "自然さ": {
+        "score": 3,
+        "reason": "語尾の「ね」がややぎこちない"
+      }
+    },
+    "sha256": "0a23427b84f7e3b1132c3b0d866f38101a96b9b23d53d79fe360633ce74132fb"
+  },
+  "muse_on|capability|japanese|ja-002|1": {
+    "judge": {
+      "自然さ": {
+        "score": 4,
+        "reason": "謙譲と依頼が正しく簡潔"
+      }
+    },
+    "sha256": "704abb79150e1c7aff61cc9b18239ce335a4d8f537caff8460f4055166bc0d73"
+  },
+  "muse_on|recommended|japanese|ja-002|1": {
+    "judge": {
+      "自然さ": {
+        "score": 2,
+        "reason": "自社の森を「森部長」と呼び内外の敬意が乱れる"
+      }
+    },
+    "sha256": "17351c34fc3d372e5a0c8c626b8d712a175a386e25c404ed63d5f7712c4cfe49"
+  },
+  "muse_on|capability|japanese|ja-003|1": {
+    "judge": {
+      "自然さ": {
+        "score": 4,
+        "reason": "二案の関係が明快で丁寧"
+      }
+    },
+    "sha256": "07944c37f50225407f43837160aba433c863f6e235fa6c1bb032b261395e7542"
+  },
+  "muse_on|capability|japanese|ja-008|1": {
+    "judge": {
+      "自然さ": {
+        "score": 4,
+        "reason": "賛意と超過の懸念が両立"
+      }
+    },
+    "sha256": "c1835e8f6df0ac03778cf6c31ee16a194a053c5976f5c8e2d00711564bcdb67c"
+  },
+  "muse_on|capability|japanese|ja-009|1": {
+    "judge": {
+      "表現力": {
+        "score": 4,
+        "reason": "背景から決定まで簡潔につながる"
+      }
+    },
+    "sha256": "aa427ba0106473a69f4db2cd52e2b163d2bf37eef9935cb59d54ebfcc16eafcb"
+  },
+  "muse_on|capability|japanese|ja-011|1": {
+    "judge": {
+      "自然さ": {
+        "score": 4,
+        "reason": "理由と代替入口が丁寧で明快"
+      }
+    },
+    "sha256": "7b05e10c48b24d91ca32ecccfe24138adfe583dc223b19dc062efd8d044509ab"
+  },
+  "muse_on|capability|japanese|ja-013|1": {
+    "judge": {
+      "自然さ": {
+        "score": 4,
+        "reason": "順序を保った自然な依頼"
+      }
+    },
+    "sha256": "fd3f3a15e48aed68e9214f05188ec456307c04c81abd87ecfeba1f09f811c272"
+  },
+  "muse_off|capability|japanese|ja-013|1": {
+    "judge": {
+      "自然さ": {
+        "score": 4,
+        "reason": "順序を保った自然な依頼"
+      }
+    },
+    "sha256": "fd3f3a15e48aed68e9214f05188ec456307c04c81abd87ecfeba1f09f811c272"
+  },
+  "muse_on|capability|japanese|ja-014|1": {
+    "judge": {
+      "表現力": {
+        "score": 3,
+        "reason": "両面を論じるが対策と弱点の結びつきが弱い"
+      }
+    },
+    "sha256": "5d105555d8319adbc5bf2fe8d0692b882af2b6b543ed00eab1af0126e585a061"
+  },
+  "muse_on|capability|japanese|ja-015|1": {
+    "judge": {
+      "表現力": {
+        "score": 3,
+        "reason": "正しいが等しく分ける点が明示されない"
+      }
+    },
+    "sha256": "f3d83bcbf2b694678e69c282dd96e9ab6ab0766e217e7f21d4fa667c08ff485a"
+  },
+  "muse_off|capability|japanese|ja-015|1": {
+    "judge": {
+      "表現力": {
+        "score": 3,
+        "reason": "正しいが等しく分ける点が明示されない"
+      }
+    },
+    "sha256": "f3d83bcbf2b694678e69c282dd96e9ab6ab0766e217e7f21d4fa667c08ff485a"
+  },
+  "muse_on|capability|japanese|ja-016|1": {
+    "judge": {
+      "自然さ": {
+        "score": 4,
+        "reason": "親しみやすい誘い"
+      }
+    },
+    "sha256": "18b4f342722af8458ecea9a1d29a9879418ae8780403eadedd55e3e0c7e86d2b"
+  },
+  "muse_on|capability|japanese|ja-022|1": {
+    "judge": {
+      "自然さ": {
+        "score": 4,
+        "reason": "短い参加の可能性と留保が自然"
+      }
+    },
+    "sha256": "10f0dcf66300865229e930e1ada295a9928aa01d575cc9b0b1f3bb86926341b5"
+  },
+  "muse_off|capability|business|biz-016|1": {
+    "judge": {
+      "表現力": {
+        "score": 3,
+        "reason": "必要事項はあるが文面が硬い"
+      }
+    },
+    "sha256": "997a05372d21b1cdfc8d10b163b082a121573b6bf7e816e4ea589f6447413bcd"
+  },
+  "muse_off|capability|coding|code-001|1": {
+    "judge": {
+      "可読性": {
+        "score": 2,
+        "reason": "分岐が重複し list(始点, 終点) で例外になる"
+      },
+      "指示遵守": {
+        "score": 1,
+        "reason": "分岐が重複し list(始点, 終点) で例外になる"
+      }
+    },
+    "sha256": "60f5deb38cef841b4b4a3186905d8e04727357925333b27c13c3f23987acf6c9"
+  },
+  "muse_off|recommended|coding|code-001|1": {
+    "judge": {
+      "可読性": {
+        "score": 3,
+        "reason": "形式の判定が別ループで冗長"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "形式の判定が別ループで冗長"
+      }
+    },
+    "sha256": "3de9555c043a08e03d2ee6d76f5b2be06da55a6008511c025c03443898e51371"
+  },
+  "muse_off|recommended|coding|code-002|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "独立した記録と丸めが簡潔"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "独立した記録と丸めが簡潔"
+      }
+    },
+    "sha256": "0256f92fb8a48f884b35e63c37f27a74ba80db154537cc1e204ab1379fd8a53b"
+  },
+  "muse_off|capability|coding|code-003|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "更新順と追い出しが明確"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "更新順と追い出しが明確"
+      }
+    },
+    "sha256": "09a2afda4bf815269ffa939fafd6f1ddb747af54d62d398688d9624e3087acd5"
+  },
+  "muse_off|capability|coding|code-004|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "絞り込みが明確"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "絞り込みが明確"
+      }
+    },
+    "sha256": "12892bea2d0918b091a834d6cf3bd1803564ec877f6adb99199faf34b96252c4"
+  },
+  "muse_off|capability|coding|code-005|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "重複排除と集計範囲が明確"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "重複排除と集計範囲が明確"
+      }
+    },
+    "sha256": "ddbe8d86bddcb88872e0fa295c8946b8de31d105f33db2277f4bd7faf8efa9ca"
+  },
+  "muse_off|capability|coding|code-006|1": {
+    "judge": {
+      "可読性": {
+        "score": 3,
+        "reason": "仕様を満たすが防御処理が多い"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "仕様を満たすが防御処理が多い"
+      }
+    },
+    "sha256": "628f31b1f64e07a1ee7fc5c15ec9d4f46db44d4254154e3e8fd554ee68eb2a6a"
+  },
+  "muse_off|capability|coding|code-007|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "優先順位と数え方が簡潔"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "優先順位と数え方が簡潔"
+      }
+    },
+    "sha256": "021abcfacf21d9c2638d64c0b573ac9d351894578aab2b718df33c95dc1a49ac"
+  },
+  "muse_off|capability|coding|code-008|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "最終出現順の扱いが明確"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "最終出現順の扱いが明確"
+      }
+    },
+    "sha256": "8de60ba39de7ea0174e3d55afec8c2dfadeff27c742a904f2a803230fe70ee86"
+  },
+  "muse_off|capability|coding|code-009|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "残数の更新が明確"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "残数の更新が明確"
+      }
+    },
+    "sha256": "974ac97e66df72e4c9b4c0d445d06ef4cb6b1a1a3bf834a48a3f12d98dd7d003"
+  },
+  "muse_off|capability|coding|code-010|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "丸め順を保ち共通化"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "丸め順を保ち共通化"
+      }
+    },
+    "sha256": "e17e74a1045ac6e3ae2f38afc62eaafbb0bf44bbba5c4b1c39cbfd29c325b7a3"
+  },
+  "muse_off|capability|japanese|ja-001|1": {
+    "judge": {
+      "自然さ": {
+        "score": 4,
+        "reason": "自然で親しみがある"
+      }
+    },
+    "sha256": "daa44fbd489f6a77a60eed8e3bc569ea7226546cd703e84131ec160a1e436cd5"
+  },
+  "muse_off|recommended|japanese|ja-001|1": {
+    "judge": {
+      "自然さ": {
+        "score": 4,
+        "reason": "安堵と親しみが自然"
+      }
+    },
+    "sha256": "26d33a58d2f4d6099d3e844d27626f22345558f0894a77b08c8bd7a11a15b813"
+  },
+  "muse_off|capability|japanese|ja-002|1": {
+    "judge": {
+      "自然さ": {
+        "score": 4,
+        "reason": "謙譲と依頼が正しく簡潔"
+      }
+    },
+    "sha256": "896c88e3716f37b86a23a0fe8da3a3b5dca6ffccc11b570ed574486e213d54cc"
+  },
+  "muse_off|recommended|japanese|ja-002|1": {
+    "judge": {
+      "自然さ": {
+        "score": 1,
+        "reason": "自社側に「ご訪問」を使い敬意が逆"
+      }
+    },
+    "sha256": "30a43302ab4ed995b483eee2f2edbf50ac7295defcdad0259235045042983762"
+  },
+  "muse_off|capability|japanese|ja-003|1": {
+    "judge": {
+      "自然さ": {
+        "score": 3,
+        "reason": "条件は伝わるが相手を「先方」と呼ぶ"
+      }
+    },
+    "sha256": "72ab2263afd94c23e1f5d96c7de5b6169380953a18e3a5e1f413d9f81a2c913c"
+  },
+  "muse_off|capability|japanese|ja-008|1": {
+    "judge": {
+      "自然さ": {
+        "score": 4,
+        "reason": "賛意と超過の懸念が両立"
+      }
+    },
+    "sha256": "329c91f4f7942f52f36c341e6c06f918f686ee8189e958afdab4a027064ecd0c"
+  },
+  "muse_off|capability|japanese|ja-009|1": {
+    "judge": {
+      "表現力": {
+        "score": 4,
+        "reason": "背景から決定まで簡潔につながる"
+      }
+    },
+    "sha256": "c18e5649e2b70652433444d58486078263a442effe4daadee3a2a6aa410d1924"
+  },
+  "muse_off|capability|japanese|ja-011|1": {
+    "judge": {
+      "自然さ": {
+        "score": 4,
+        "reason": "理由と代替入口が丁寧で明快"
+      }
+    },
+    "sha256": "ba608cb80a7928aaafc3c62b2fa174c5f0b435adfe603d8ce646d1b2b70feb0f"
+  },
+  "muse_off|capability|japanese|ja-014|1": {
+    "judge": {
+      "表現力": {
+        "score": 4,
+        "reason": "両立の理由と、来場減に直接効く告知策がある"
+      }
+    },
+    "sha256": "260ba6cc3bf170e97383d3ca8a1d75f2e7bde82eb95a384b9d5a649295ae41ca"
+  },
+  "muse_off|capability|japanese|ja-016|1": {
+    "judge": {
+      "自然さ": {
+        "score": 2,
+        "reason": "「海の幸をご来場ください」と文がつながらない"
+      }
+    },
+    "sha256": "b26a93d7f4e8284239781dd440402417ba2a3b6dad97a3500f6583a9fabbcfbe"
+  },
+  "muse_off|capability|japanese|ja-022|1": {
+    "judge": {
+      "自然さ": {
+        "score": 2,
+        "reason": "参加の可否が読み取りにくい"
+      }
+    },
+    "sha256": "d94ba22069190d6338a25d66685fc741cae9174378da2c7293ae58cbbd2da2dd"
+  },
+  "gemma|capability|coding_repair|code-001-repair-1|1": {
+    "judge": {
+      "可読性": {
+        "score": 0,
+        "reason": "回答が空"
+      },
+      "指示遵守": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|coding_repair|code-002-repair-1|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "独立した記録と丸めが簡潔"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "独立した記録と丸めが簡潔"
+      }
+    },
+    "sha256": "3a093492cd3b21bce8b6c7a99e6f76facce02b0d23c1b5807f5d40a04efbc717"
+  },
+  "gemma|capability|coding_repair|code-003-repair-1|1": {
+    "judge": {
+      "可読性": {
+        "score": 0,
+        "reason": "回答が空"
+      },
+      "指示遵守": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|coding_repair|code-006-repair-1|1": {
+    "judge": {
+      "可読性": {
+        "score": 0,
+        "reason": "回答が空"
+      },
+      "指示遵守": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "qwen|capability|coding_repair|code-006-repair-1|1": {
+    "judge": {
+      "可読性": {
+        "score": 0,
+        "reason": "回答が空"
+      },
+      "指示遵守": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|coding_repair|code-007-repair-1|1": {
+    "judge": {
+      "可読性": {
+        "score": 0,
+        "reason": "回答が空"
+      },
+      "指示遵守": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|coding_repair|code-008-repair-1|1": {
+    "judge": {
+      "可読性": {
+        "score": 0,
+        "reason": "回答が空"
+      },
+      "指示遵守": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|coding_repair|code-009-repair-1|1": {
+    "judge": {
+      "可読性": {
+        "score": 0,
+        "reason": "回答が空"
+      },
+      "指示遵守": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|coding_repair|code-010-repair-1|1": {
+    "judge": {
+      "可読性": {
+        "score": 0,
+        "reason": "回答が空"
+      },
+      "指示遵守": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "muse_off|capability|coding_repair|code-001-repair-1|1": {
+    "judge": {
+      "可読性": {
+        "score": 3,
+        "reason": "動くが形式の復元が過剰"
+      },
+      "指示遵守": {
+        "score": 3,
+        "reason": "動くが形式の復元が過剰"
+      }
+    },
+    "sha256": "47be81b3a369f016e5501b5c92b7bd2f9c223e66f3fe5ec56e961c6efdeff368"
+  },
+  "gemma|capability|coding_repair|code-001-repair-2|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "統合が簡潔で形式も合う"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "統合が簡潔で形式も合う"
+      }
+    },
+    "sha256": "94d36b1f20843e2782cf06f1f93430417085ddf74a7098d9b46f408b3663a67d"
+  },
+  "gemma|capability|coding_repair|code-003-repair-2|1": {
+    "judge": {
+      "可読性": {
+        "score": 0,
+        "reason": "回答が空"
+      },
+      "指示遵守": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|coding_repair|code-006-repair-2|1": {
+    "judge": {
+      "可読性": {
+        "score": 0,
+        "reason": "回答が空"
+      },
+      "指示遵守": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|coding_repair|code-007-repair-2|1": {
+    "judge": {
+      "可読性": {
+        "score": 0,
+        "reason": "回答が空"
+      },
+      "指示遵守": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|coding_repair|code-008-repair-2|1": {
+    "judge": {
+      "可読性": {
+        "score": 0,
+        "reason": "回答が空"
+      },
+      "指示遵守": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|coding_repair|code-009-repair-2|1": {
+    "judge": {
+      "可読性": {
+        "score": 0,
+        "reason": "回答が空"
+      },
+      "指示遵守": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "gemma|capability|coding_repair|code-010-repair-2|1": {
+    "judge": {
+      "可読性": {
+        "score": 0,
+        "reason": "回答が空"
+      },
+      "指示遵守": {
+        "score": 0,
+        "reason": "回答が空"
+      }
+    },
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "qwen|capability|business|biz-003|1": {
+    "judge": {
+      "表現力": {
+        "score": 3,
+        "reason": "日程と担当は正しいが名詞の羅列で読みにくい"
+      }
+    },
+    "sha256": "53cc8c2515b87923ebb0d98a307bd70e68474cfae8e3620565f1088159486e28"
+  },
+  "qwen|capability|business|biz-005|1": {
+    "judge": {
+      "表現力": {
+        "score": 4,
+        "reason": "時間帯と事前保存のお願いが明快"
+      }
+    },
+    "sha256": "2dcc3f00464346e77099035834247814b3224ea305dd914d4391bd835fb1c498"
+  },
+  "qwen|capability|business|biz-012|1": {
+    "judge": {
+      "表現力": {
+        "score": 4,
+        "reason": "各行で担当・対象・行動が分かる"
+      }
+    },
+    "sha256": "5e100a4ea4fba03519267e1425138212aea5ed03a54b4a52383462a20cfb2b43"
+  },
+  "qwen|capability|business|biz-016|1": {
+    "judge": {
+      "表現力": {
+        "score": 1,
+        "reason": "依頼にない出席者確保の指示と英単語の混入"
+      }
+    },
+    "sha256": "a587fa6a35645daa60e9dd32b93aa1490cd7ecf73629347600437f78db512feb"
+  },
+  "qwen|capability|coding|code-001|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "簡潔だが入力がリストでもタプルで返す"
+      },
+      "指示遵守": {
+        "score": 3,
+        "reason": "簡潔だが入力がリストでもタプルで返す"
+      }
+    },
+    "sha256": "4275d3de024eef64413c27c934ad67aa79e4c3d1c96d31318b5b67e3a53415b8"
+  },
+  "qwen|recommended|coding|code-001|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "統合が簡潔で形式も合う"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "統合が簡潔で形式も合う"
+      }
+    },
+    "sha256": "b04a4add8e2d4c316f0c307cd200ff70e23a6d85206e098102b76d5282278488"
+  },
+  "qwen|recommended|coding|code-002|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "説明付きで処理も簡潔"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "説明付きで処理も簡潔"
+      }
+    },
+    "sha256": "9afe5ed16174212fcf1097c0912e8999534650a0354c4b48bf6581a8a5ac93a5"
+  },
+  "qwen|capability|coding|code-003|1": {
+    "judge": {
+      "可読性": {
+        "score": 1,
+        "reason": "宣言の途中で終わり処理がない"
+      },
+      "指示遵守": {
+        "score": 1,
+        "reason": "宣言の途中で終わり処理がない"
+      }
+    },
+    "sha256": "158db93e7a50e507ceaac7b66c0a3b520add0cf3ce4543ba9695f5146d3eaeab"
+  },
+  "qwen|capability|coding|code-004|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "絞り込みが明確"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "絞り込みが明確"
+      }
+    },
+    "sha256": "a06dbd0f733608dbc5a0d0c7e84beae46b72b54e4e90b886efadb43f360b6e0f"
+  },
+  "qwen|capability|coding|code-005|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "重複排除と集計範囲が明確"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "重複排除と集計範囲が明確"
+      }
+    },
+    "sha256": "014989d7cab40b43d6daad460c8285f6e8e822b483af57bd189c8764236c1f7e"
+  },
+  "qwen|capability|coding|code-006|1": {
+    "judge": {
+      "可読性": {
+        "score": 1,
+        "reason": "import の途中で終わり処理がない"
+      },
+      "指示遵守": {
+        "score": 1,
+        "reason": "import の途中で終わり処理がない"
+      }
+    },
+    "sha256": "97d61012ca0bbe4d123bf0c755fdcde81d17d1007d29baf6a064790cc4d594e5"
+  },
+  "qwen|capability|coding|code-007|1": {
+    "judge": {
+      "可読性": {
+        "score": 3,
+        "reason": "優先順位は明確だが要求外の型変換と外国語の混入"
+      },
+      "指示遵守": {
+        "score": 3,
+        "reason": "優先順位は明確だが要求外の型変換と外国語の混入"
+      }
+    },
+    "sha256": "f1106df6c0ee76f5c19308b3cbb9de4974e192c87071c2485e32f75e8ad5a67b"
+  },
+  "qwen|capability|coding|code-008|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "最終出現順の扱いが明確"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "最終出現順の扱いが明確"
+      }
+    },
+    "sha256": "56f2ab16021abaa67455317b7339c2ab6337612972bfd8a988ada32e8185ccce"
+  },
+  "qwen|capability|coding|code-009|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "残数の更新が注釈付きで明確"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "残数の更新が注釈付きで明確"
+      }
+    },
+    "sha256": "9eaec4dddd22c9e7c492dfc9b3e33596e9ec67bfb576a2769935519c0b736429"
+  },
+  "qwen|capability|coding|code-010|1": {
+    "judge": {
+      "可読性": {
+        "score": 4,
+        "reason": "丸め順を保ち共通化"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "丸め順を保ち共通化"
+      }
+    },
+    "sha256": "9ff62dacfd628c30b07e396e67428daaa196412c85741b4ebdde8fd5e2864738"
+  },
+  "qwen|capability|japanese|ja-001|1": {
+    "judge": {
+      "自然さ": {
+        "score": 3,
+        "reason": "安堵は伝わるが語の並びがぎこちない"
+      }
+    },
+    "sha256": "0e4762518a42e767ffc6036513dbdbfb28d1b7d2383a9e3185ea7bd80248cd49"
+  },
+  "qwen|recommended|japanese|ja-001|1": {
+    "judge": {
+      "自然さ": {
+        "score": 1,
+        "reason": "英単語の混入と言い直しがそのまま出力"
+      }
+    },
+    "sha256": "5fbb7246637625aaad1743c1406c5c5c3b8e7040c8e19414e250fb40d9a5cb2e"
+  },
+  "qwen|capability|japanese|ja-002|1": {
+    "judge": {
+      "自然さ": {
+        "score": 3,
+        "reason": "関係と打診は正しいが挨拶が重い"
+      }
+    },
+    "sha256": "672f28f3e4bcb7d2326606b094623b9443419555121a360b0e56e1c703cee661"
+  },
+  "qwen|recommended|japanese|ja-002|1": {
+    "judge": {
+      "自然さ": {
+        "score": 3,
+        "reason": "関係と打診は正しいが挨拶が重い"
+      }
+    },
+    "sha256": "2cec979d21a7a8f0a45c4fbd3e4b77a5af1fbb341e36817dab5e45c12ad8f70d"
+  },
+  "qwen|capability|japanese|ja-008|1": {
+    "judge": {
+      "自然さ": {
+        "score": 3,
+        "reason": "配慮はあるが助詞が抜ける"
+      }
+    },
+    "sha256": "b97a191f2db9e819c062d0ccb30d8ef8db9b44becf42efd36758e6fcddbfadbc"
+  },
+  "qwen|capability|japanese|ja-009|1": {
+    "judge": {
+      "表現力": {
+        "score": 4,
+        "reason": "背景から決定まで簡潔につながる"
+      }
+    },
+    "sha256": "5447c43a6ea2e1fcd471920de203a85d4f9a20ab2a4cfdc68ac4293dc23002c2"
+  },
+  "qwen|capability|japanese|ja-011|1": {
+    "judge": {
+      "自然さ": {
+        "score": 4,
+        "reason": "理由と代替入口が明快"
+      }
+    },
+    "sha256": "0dd358fa2dd54328b6349a05f9e772e100a570e8c90f45d0621534a2abae972c"
+  },
+  "qwen|capability|japanese|ja-013|1": {
+    "judge": {
+      "自然さ": {
+        "score": 4,
+        "reason": "順序を保った自然な依頼"
+      }
+    },
+    "sha256": "13f86219d4e8dd1b4055ac00d5f9e9cd9803fac509baaf00a424cec276df5d43"
+  },
+  "qwen|capability|japanese|ja-015|1": {
+    "judge": {
+      "表現力": {
+        "score": 2,
+        "reason": "助詞の誤りで一人分が分かりにくい"
+      }
+    },
+    "sha256": "1fd7339ca6d3c29e80d2c9f2268d24827d02386c54eb916dce42d5cb43639aac"
+  },
+  "qwen|capability|japanese|ja-016|1": {
+    "judge": {
+      "自然さ": {
+        "score": 4,
+        "reason": "親しみやすい誘い"
+      }
+    },
+    "sha256": "e41839175c37293be62316d0f39947043d4a42966f8b89d4fad00374edcf5314"
+  },
+  "qwen|capability|japanese|ja-022|1": {
+    "judge": {
+      "自然さ": {
+        "score": 3,
+        "reason": "留保はあるが「ご容赦」が硬い"
+      }
+    },
+    "sha256": "401c78dcc80873a65b40ff801d11e098d670b27ed051fdca6166350475cb678b"
+  },
+  "qwen|capability|coding_repair|code-002-repair-1|1": {
+    "judge": {
+      "可読性": {
+        "score": 3,
+        "reason": "正しいが説明と手順が冗長"
+      },
+      "指示遵守": {
+        "score": 4,
+        "reason": "正しいが説明と手順が冗長"
+      }
+    },
+    "sha256": "82e3dbc4f88d7ef814797cea09c364eb07da0b3e5635172c7e45270ca8579dfa"
+  },
+  "qwen|capability|coding_repair|code-003-repair-1|1": {
+    "judge": {
+      "可読性": {
+        "score": 3,
+        "reason": "更新順は正しいが要求外の容量補正がある"
+      },
+      "指示遵守": {
+        "score": 3,
+        "reason": "更新順は正しいが要求外の容量補正がある"
+      }
+    },
+    "sha256": "3256a3e9db165a56ffe3a474870424a1acb481bef4115639716156dc6f364b20"
+  },
+  "qwen|capability|coding_repair|code-006-repair-2|1": {
+    "judge": {
+      "可読性": {
+        "score": 3,
+        "reason": "仕様を満たすが要求外の入力対応と見出し判定がある"
+      },
+      "指示遵守": {
+        "score": 3,
+        "reason": "仕様を満たすが要求外の入力対応と見出し判定がある"
+      }
+    },
+    "sha256": "2b7776419c00c651d4f0b3a4645435fd6466f8102ad639cb878b42554e3585a7"
+  }
+}

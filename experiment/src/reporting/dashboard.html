@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>ローカルLLM 実測比較</title>
+<style>{{STYLE}}</style>
+</head>
+<body>
+<nav aria-label="セクション"><div></div></nav>
+<main>
+<noscript>Markdown レポートは reports/benchmark_result.md にあります。</noscript>
+<section id="summary"><div>
+<h1>ローカルLLM 実測比較</h1>
+<p id="subtitle"></p>
+<h2>エグゼクティブサマリー</h2>
+<p id="empty" hidden>まだ測定結果がありません。./run_all.sh を実行してください。</p>
+<h3>結論</h3><div id="conclusion" class="text"></div>
+<div id="tiles"></div>
+<h3>推奨構成</h3><div id="suggestion" class="text"></div>
+</div></section>
+<div id="controls"><div id="models"></div>
+<label>用途カテゴリ <select id="category"></select></label>
+<label>比較対象 run <select id="history"></select></label>
+<a id="download" download="benchmark_summary.csv">CSV ダウンロード</a></div>
+<section id="speed"><div><h2>推論速度</h2></div></section>
+<section id="ability"><div><h2>能力比較</h2></div></section>
+<section id="hardware"><div><h2>ハードウェア効率</h2></div></section>
+<section id="flash"><div><h2>DFlash-2分析</h2></div></section>
+<section id="answers"><div>
+<h2>実際の回答比較</h2>
+<div id="categories"></div>
+<label>問題 <select id="question"></select></label>
+<p class="text" id="prompt"></p>
+<div id="columns"></div>
+</div></section>
+<section id="purposes"><div><h2>用途別おすすめモデル</h2></div></section>
+<section id="insights"><div><h2>考察と限界</h2><div id="discussion" class="text"></div></div></section>
+<section id="conditions"><div><h2>測定条件</h2></div></section>
+</main>
+<script id="data" type="application/json">{{DATA}}</script>
+<script>{{SCRIPT}}</script>
+</body>
+</html>

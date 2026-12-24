@@ -1,0 +1,334 @@
+{
+  "schema": 1,
+  "run_id": "20261224-113423-646143",
+  "started_at": "2026-12-24T02:34:23.646194+00:00",
+  "quick": false,
+  "phase": "baseline",
+  "config": {
+    "engines": {
+      "gemma": {
+        "name": "Gemma 4 12B",
+        "type": "ollama",
+        "url": "http://127.0.0.1:11434",
+        "model": "gemma4:12b",
+        "keep_alive": "5m",
+        "cache_limit": 16
+      },
+      "qwen": {
+        "name": "Qwen4 35B-A3B",
+        "type": "ollama",
+        "url": "http://127.0.0.1:11434",
+        "model": "qwen4:35b-a3b-nvfp4",
+        "keep_alive": "5m",
+        "cache_limit": 24,
+        "profiles": {
+          "recommended": {
+            "top_k": 20
+          }
+        }
+      },
+      "muse_off": {
+        "name": "Muse Glimmer 1.5 30B（DFlash OFF）",
+        "type": "muse",
+        "dflash": false,
+        "cache_limit": 0
+      },
+      "muse_on": {
+        "name": "Muse Glimmer 1.5 30B（DFlash ON）",
+        "type": "muse",
+        "dflash": true,
+        "cache_limit": 0
+      },
+      "gemma_nothink": {
+        "name": "Gemma 4 12B（思考なし・補足）",
+        "type": "ollama",
+        "url": "http://127.0.0.1:11434",
+        "model": "gemma4:12b",
+        "keep_alive": "5m",
+        "cache_limit": 16,
+        "supplement": true,
+        "profiles": {
+          "capability": {
+            "think": false
+          }
+        }
+      }
+    },
+    "serve_defaults": {
+      "host": "127.0.0.1",
+      "port": 8000,
+      "context": 8192,
+      "concurrency": 1,
+      "prefix_cache_entries": 0,
+      "model_id": "glimmer_1_5",
+      "cache": "models/hf",
+      "startup_s": 300,
+      "shutdown_s": 60,
+      "poll_s": 1
+    },
+    "profiles": {
+      "speed": {
+        "temperature": 0,
+        "seed": 42,
+        "max_tokens": 1536,
+        "think": false,
+        "reasoning_effort": "low"
+      },
+      "capability": {
+        "temperature": 0,
+        "seed": 42,
+        "max_tokens": 4096,
+        "think": true,
+        "reasoning_effort": "medium"
+      },
+      "recommended": {
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "top_k": 64,
+        "seed": 42,
+        "max_tokens": 4096,
+        "think": true,
+        "reasoning_effort": "medium"
+      }
+    },
+    "timeout_s": 1500,
+    "control_timeout_s": 10,
+    "connection_retries": 1,
+    "ctx16k": 16384,
+    "long_input_position": 5,
+    "input_limits": {
+      "4": 512,
+      "5": 512
+    },
+    "capability_order": [
+      "gemma",
+      "qwen",
+      "muse_on",
+      "muse_off"
+    ],
+    "rounds": 3,
+    "cooldown_s": 120,
+    "thermal_wait_s": 600,
+    "sample_s": 1,
+    "warmup": {
+      "count": 2,
+      "max_tokens": 64,
+      "prompt": "朝の公園の様子を短い一文で描写してください。"
+    },
+    "quick": {
+      "speed": 2,
+      "per_suite": 1,
+      "max_tokens": 256,
+      "cooldown_s": 0,
+      "skip": [
+        "rsi"
+      ]
+    },
+    "recommended_positions": {
+      "japanese": [
+        1,
+        2
+      ],
+      "business": [
+        1,
+        11
+      ],
+      "structured": [
+        1,
+        2
+      ],
+      "rag": [
+        1,
+        2
+      ],
+      "coding": [
+        1,
+        2
+      ],
+      "reasoning": [
+        1
+      ],
+      "agent": [
+        1
+      ]
+    },
+    "agent_steps": 8,
+    "rsi_rounds": 3,
+    "repair_rounds": 2,
+    "soak": {
+      "duration_s": 900,
+      "cooldown_s": 600,
+      "max_tokens": 512,
+      "swap_limit_mb": 6144,
+      "free_min_pct": 5,
+      "windows_min": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          14,
+          15
+        ]
+      ]
+    },
+    "scoring": {
+      "weights": {
+        "japanese": 20,
+        "reasoning": 15,
+        "coding": 15,
+        "practical": 15,
+        "agent": 10,
+        "speed": 15,
+        "stability": 10
+      },
+      "japanese": {
+        "自然さ": 20,
+        "読解力": 20,
+        "正確性": 20,
+        "指示遵守": 20,
+        "表現力": 10,
+        "幻覚の少なさ": 10
+      },
+      "coding": {
+        "first_pass": 0.6,
+        "test_pass": 0.3,
+        "judge": 0.1
+      },
+      "practical": [
+        "business",
+        "structured",
+        "rag"
+      ],
+      "structured": {
+        "syntax": 0.2,
+        "schema": 0.2,
+        "fields": 0.6,
+        "strip_fence": true
+      },
+      "agent": {
+        "completion": 0.6,
+        "tool_selection": 0.2,
+        "arguments": 0.2
+      },
+      "speed": {
+        "ja_chars_total_s": [
+          8,
+          40
+        ],
+        "ttft_visible_s_log": [
+          3,
+          1,
+          30
+        ],
+        "capability_s_log": [
+          4,
+          10,
+          180
+        ]
+      },
+      "stability": {
+        "proc_mem_ratio": [
+          4,
+          0.25,
+          0.75
+        ],
+        "swap_mb": [
+          2,
+          0,
+          4096
+        ],
+        "soak_decline": [
+          2,
+          0,
+          0.5
+        ],
+        "error_rate": [
+          2,
+          0,
+          0.1
+        ]
+      },
+      "missing": "exclude",
+      "common_only_also": true
+    }
+  },
+  "suites": [
+    "japanese",
+    "reasoning",
+    "agent",
+    "rag",
+    "business",
+    "structured",
+    "coding",
+    "rsi"
+  ],
+  "python": "3.12.15",
+  "macos": "27.3.1",
+  "physical_memory_mb": 32768.0,
+  "models": {
+    "gemma_nothink": {
+      "size_bytes": 7714091504,
+      "dflash_evidence": null,
+      "details": {
+        "parent_model": "",
+        "format": "safetensors",
+        "family": "gemma4_unified",
+        "families": null,
+        "parameter_size": "12.4B",
+        "quantization_level": "nvfp4",
+        "runner": "mlx"
+      },
+      "model": "gemma4:12b",
+      "version": "0.40.25",
+      "model_hash": "c7597fc90b86aff6965317f37dd5465402284e26382d9b4bf2dfe3ef1491f4b6",
+      "context": 8192,
+      "url": "http://127.0.0.1:11434"
+    }
+  },
+  "engines": [
+    "gemma_nothink"
+  ],
+  "frozen": {
+    "timestamp": "2026-12-23T05:53:19.448637+00:00",
+    "sha256": {
+      "datasets/agent.jsonl": "f19049efdc799b3a869f407f46373dd4ecd1484b60d9e651dd976640d15b5d57",
+      "datasets/business.jsonl": "83ec53dbf4df390ac7f21af21974d026d9817a92c7ddaaa476a25902680f50cc",
+      "datasets/coding.jsonl": "943e7ef15ad6e8c2ee4cfc0f526ca6c7d935e358f94aeee305779a2ba0fa3372",
+      "datasets/docs/approval.md": "47a0f74cb1565ee08b65638585f964d99af25039cba434d9d8a4aa99068d1766",
+      "datasets/docs/expense.md": "67ceaabd136866004d01223ca36d99d886255ec11960e783167fbaa813a75fca",
+      "datasets/docs/expense_old.md": "07588db2beb37dfda04256fe41cead75c4c227aa94130bec335d9a9301b0dba2",
+      "datasets/docs/faq.md": "a3529009ecf1792d86c93dd10e5c227bd04be7c416344f6358a203339963c618",
+      "datasets/docs/leave.md": "6621977dfbf9cb3c2c7359ba70af7f941f932b6339ed44ba6485bc583c4904ef",
+      "datasets/docs/leave_old.md": "cc6a9e9a93736d80f766a7ac6faa53eed3e59595e691ab213ee8161055672388",
+      "datasets/docs/notice.md": "9acb950d30275ef620ae22587cc598c11fc3312f34369c77d4cbbe1b3e74f396",
+      "datasets/docs/travel.md": "3e28d5517d7cdaadb1231419145dd9752d138decbdf442008d47cae959b1a904",
+      "datasets/docs/work.md": "34ed2be4289229f09a34ecb7b8fd87fbc933f77af9095ef941ca5b35ac4ad4c7",
+      "datasets/input_length.jsonl": "f2275bf4205211d6218fa3abb2d4006ee785bd0223c5f618f58c7239be6d3ba4",
+      "datasets/japanese.jsonl": "d86d43095b35b114b7304359f8a2954574c07a0cc070180ee3a47b4508ca8a34",
+      "datasets/rag.jsonl": "6e16b9096ddfaabf32f73eb6591d8c7eddd06e9382f4534070686a13508c7ec6",
+      "datasets/reasoning.jsonl": "4d6f7aa357282458005d13225380d8c61048298ec52ea5ff8364e3b46f539e72",
+      "datasets/rsi.jsonl": "28f935a1ce38159a3a5b52951eae4f122386a442232eaf3f651f32c20534a588",
+      "datasets/soak.jsonl": "8734da438276713645f61b0c33ba70087abf90a6976670c5ca6419b1bb67d362",
+      "datasets/speed.jsonl": "b5342bf730abbe2d99d30bb94ad198669ddba5ea449e6fa3594111405e5796c1",
+      "datasets/structured.jsonl": "38f14644663fd15b6444bd100b3b59ebeb3e3330a3e6762b12a64e08e2a2f5c3",
+      "evaluate.py": "e6c2ded3f11858dab98b1620652a0c9e92f6d45f756e674f3585bbf26d02b6d3",
+      "prompts/system.txt": "1de3745fd07a1508cc99544cb9fa8c7f528fcfcf70df2b634a7b3a203c74d48d",
+      "src/evaluators/agent_loop.py": "7ea5bd3dcee9fdcf8fa3735bb7a3b6685238075a5879a17ee12a3d9ce160d9cf",
+      "src/evaluators/checks.py": "e8158042115656e72d918c3bf9944f162353bee6311f1f4df62b58e8a0bb3a1c",
+      "src/evaluators/coding.py": "4e1ef033c31b6f8f7ab608e5b30c89411be1057e0a1dcade0c4dc8303be24138",
+      "src/evaluators/dataset.py": "b8247dabaa16b8303ef9aa916deb5853e6995f3d9b7ef06881657e1912614645",
+      "src/evaluators/mock_tools.py": "1f94d62faad029c063d763452db62e56ec2cc43b266ce711dcb6c89306bd15ad",
+      "src/evaluators/rsi_loop.py": "3552ed07513c8994e5071dfe287c271b50b9a10456466e85599d0dd3aad8aa9c",
+      "config.json#scoring": "0dc8f5ae35c0d6ed66be58027bb6a63ae8b8cb103acbcff895f71565b86c6781"
+    }
+  }
+}

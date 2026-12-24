@@ -1,0 +1,23 @@
+.venv/
+models/
+.cache/
+__pycache__/
+*.pyc
+node_modules/
+logs/
+run/
+*.pte
+*.ptn
+*.gguf
+*.safetensors
+.env
+.env.*
+*.key
+*.pem
+config.local.json
+experiment/results/benchmark_raw.jsonl
+.DS_Store
+.worktrees/
+# generate_report.py で作り直せる
+experiment/reports/*.html
+experiment/reports/*.md

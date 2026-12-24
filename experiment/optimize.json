@@ -1,0 +1,8 @@
+{
+  "base": {"purpose": "比較の基準（変更なし、1 ラウンド）", "engines": ["muse_on"], "config": {"rounds": 1}},
+  "kv_q4": {"purpose": "KV キャッシュを量子化", "engines": ["muse_on"], "config": {"rounds": 1, "engines": {"muse_on": {"args": ["--kv-storage", "q4_gs32_zpf16"]}}}},
+  "draft3": {"purpose": "DFlash-2 の先読み数を 3 に制限", "engines": ["muse_on"], "config": {"rounds": 1, "engines": {"muse_on": {"args": ["--dflash-n-draft", "3"]}}}},
+  "prefix4": {"purpose": "会話の途中までの処理結果を再利用", "engines": ["muse_on"], "config": {"serve_defaults": {"prefix_cache_entries": 4}}},
+  "effort_low": {"purpose": "reasoning_effort を low に", "engines": ["muse_on"], "config": {"profiles": {"capability": {"reasoning_effort": "low"}}}},
+  "gemma_long": {"purpose": "Gemma の出力上限を 12288 トークンに（収めるためコンテキスト長も 16384 に変更。未測定）", "engines": ["gemma"], "config": {"serve_defaults": {"context": 16384}, "profiles": {"capability": {"max_tokens": 12288}, "recommended": {"max_tokens": 12288}}}}
+}

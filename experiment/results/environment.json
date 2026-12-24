@@ -1,0 +1,53 @@
+{
+  "macos": "27.3.1",
+  "arch": "arm64",
+  "cpu": "Apple M4",
+  "cpu_cores": 10,
+  "gpu_cores": [
+    "10"
+  ],
+  "gpu_usage": null,
+  "physical_memory_mb": 32768.0,
+  "memory": {
+    "proc_footprint_peak_mb": null,
+    "proc_rss_peak_mb": null,
+    "proc_mem_peak_mb": null,
+    "system_used_mb": 12086.75,
+    "free_pct_min": 85,
+    "swap_used_mb_after": 3163.44
+  },
+  "python": "3.12.15",
+  "uv": "uv 0.13.4 (7456b60bc 2026-10-20 aarch64-apple-darwin)",
+  "brew": true,
+  "power": "Now drawing from 'AC Power'",
+  "thermal": "nominal",
+  "pmset": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+  "muse": {
+    "model_hash": "f4fba817880205cf67c2822cb727e6df37d17ac054ab65ca9d49905cd1aec4a6",
+    "size_bytes": 16239454976,
+    "checkpoint": "model.pte",
+    "variant": "metal-int4-text",
+    "cache": "models/hf",
+    "version": "0.1.0rc7"
+  },
+  "gemma": {
+    "version": "0.40.25",
+    "model": "gemma4:12b",
+    "models": [
+      "gemma4:12b"
+    ],
+    "details": {
+      "parent_model": "",
+      "format": "safetensors",
+      "family": "gemma4_unified",
+      "families": null,
+      "parameter_size": "12.4B",
+      "quantization_level": "nvfp4",
+      "runner": "mlx"
+    },
+    "model_hash": "c7597fc90b86aff6965317f37dd5465402284e26382d9b4bf2dfe3ef1491f4b6",
+    "size_bytes": 7714091504,
+    "storage": "~/.ollama/models",
+    "backend": null
+  }
+}
